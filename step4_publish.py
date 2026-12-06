@@ -17,10 +17,10 @@ KEEP = 100  # number of episodes to keep in the feed
 # >>> Edit this section to suit you <<<
 # (The Turkish title/description are shown to Turkish listeners, so they stay in Turkish.)
 PODCASTS = {
-    "tr": {"title": "Sabah Paketi",
+    "tr": {"title": "First Boot | Türkçe",
            "description": "Her sabah teknoloji ve siber güvenlik dünyasının en önemli haberleri.",
-           "language": "tr", "author": "Emrehan", "email": "emrehan.ozyurek@gmail.com"},
-    "en": {"title": "Morning Handshake",
+           "language": "tr", "author": "Emrehan", "email": "senin@mailin.com"},
+    "en": {"title": "First Boot",
            "description": "The most important tech and cybersecurity news, every morning.",
            "language": "en", "author": "Emrehan", "email": "senin@mailin.com"},
 }
@@ -66,7 +66,7 @@ def build_feed(lang, episodes):
       <itunes:name>{escape(p['author'])}</itunes:name>
       <itunes:email>{p['email']}</itunes:email>
     </itunes:owner>
-    <itunes:image href="{SITE}/cover_{lang}.jpg"/>
+    <itunes:image href="{SITE}/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
 {items_xml}
