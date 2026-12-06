@@ -1,58 +1,59 @@
-# First Boot — Otomatik Günlük Teknoloji ve Güvenlik Podcast'i
+# First Boot — Automated Daily Tech and Security Podcast
 
-Her sabah: haberleri toplar → önemine göre sıralar → Türkçe ve İngilizce senaryo yazar →
-ücretsiz olarak seslendirir (kadın sesi; İngilizce İngiliz aksanlı) → RSS ile Spotify, Apple ve YouTube'a yayınlar.
+Every morning it: collects the news → ranks it by importance → writes Turkish and English scripts →
+converts them to speech for free (female voices; British accent for English) → publishes via RSS to Spotify, Apple and YouTube.
 
-## Dosyalar
+## Files
 
-| Dosya | Görevi |
+| File | Purpose |
 |---|---|
-| `step1_news.py` | Haberleri toplar ve önemine göre sıralar (Anthropic kullanır) |
-| `step2_script.py` | Türkçe + İngilizce senaryo yazar (Anthropic kullanır) |
-| `step3_tts.py` | Senaryoyu ücretsiz seslendirir (edge-tts, anahtar gerekmez) |
-| `step4_publish.py` | Ses dosyasını yükler, RSS akışını günceller |
-| `.github/workflows/daily.yml` | Her sabah hepsini sırayla çalıştırır |
-| `requirements.txt` | Gerekli Python paketleri |
-| `.gitignore` | Depoya gitmemesi gereken dosyalar |
+| `step1_news.py` | Collects news and ranks it by importance (uses Anthropic) |
+| `step2_script.py` | Writes the Turkish + English scripts (uses Anthropic) |
+| `step3_tts.py` | Converts the scripts to speech for free (edge-tts, no key needed) |
+| `step4_publish.py` | Uploads the audio and updates the RSS feeds |
+| `.github/workflows/daily.yml` | Runs everything in order every morning |
+| `requirements.txt` | Required Python packages |
+| `.gitignore` | Files that should not be committed |
+| `docs/cover.jpg` | Podcast cover (3000x3000), used by both feeds |
 
-## Ücretler
+## Costs
 
-Tek ücretli kalem Anthropic API'si (haber puanlama ve senaryo). Yeni hesaba verilen deneme kredisi
-başlangıç için yeterli. GitHub, seslendirme ve podcast platformları ücretsiz.
+The only paid item is the Anthropic API (news scoring and scripts). The free trial credit on a new
+account is enough to get started. GitHub, text-to-speech and the podcast platforms are free.
 
-## Kurulum (bir kerelik)
+## Setup (one time)
 
-1. **API anahtarı:** console.anthropic.com → API Keys → Create Key. `sk-ant-` ile başlayan uzun kodu kopyala.
-   Kimseyle paylaşma, koda yazma.
-2. **Depo herkese açık olsun:** Settings → en alt → Change visibility → Public.
-3. **Dosyaları yükle:** Add file → Upload files → bu klasördeki dosyaları sürükle → Commit changes.
-4. **daily.yml:** Add file → Create new file → ad kutusuna `.github/workflows/daily.yml` yaz →
-   dosyanın içeriğini yapıştır → Commit changes. (Zaten varsa: dosyayı aç → kalem → içeriği değiştir.)
-5. **Anahtarı ekle:** Settings → Secrets and variables → Actions → New repository secret →
-   Name: `ANTHROPIC_API_KEY`, Secret: `sk-ant-...` kodun.
-6. **Yazma izni:** Settings → Actions → General → Workflow permissions → Read and write permissions → Save.
-7. **E-posta:** `step4_publish.py` içindeki iki `senin@mailin.com` yerine kendi adresini yaz.
-8. **Kapaklar:** 3000x3000 piksel iki kare görsel hazırla (Canva). `docs/cover_tr.jpg` ve `docs/cover_en.jpg`
-   olarak yükle (Upload files ekranında ad kutusuna `docs/` yazarak ya da önce docs klasörünü oluşturarak).
-9. **İlk çalıştırma:** Actions sekmesi → Daily Podcast → Run workflow. Yeşil tik bekle (birkaç dakika).
-10. **GitHub Pages:** Settings → Pages → Branch: `main`, klasör: `/docs` → Save.
-11. **Kontrol:** Şu adresler açılmalı:
-    - `https://KULLANICIADIN.github.io/first-boot/feed_tr.xml`
-    - `https://KULLANICIADIN.github.io/first-boot/feed_en.xml`
-12. **Platformlara bağla (her dil için bir kez):**
-    - Spotify: creators.spotify.com → podcast ekle → RSS ile getir → adresi yapıştır → e-postana gelen kodu gir.
-    - Apple: podcastsconnect.apple.com → yeni şov → RSS feed → adresi yapıştır.
-    - YouTube Music: YouTube Studio → Oluştur → Yeni podcast → RSS ile ekle.
+1. **API key:** console.anthropic.com → API Keys → Create Key. Copy the long key starting with `sk-ant-`.
+   Never share it or put it in the code.
+2. **Make the repo public:** Settings → bottom of the page → Change visibility → Public.
+3. **Upload the files:** Add file → Upload files → drag the files in → Commit changes.
+4. **daily.yml:** Add file → Create new file → type `.github/workflows/daily.yml` in the name box →
+   paste the file's content → Commit changes. (If it already exists: open it → pencil icon → replace the content.)
+5. **Add the key:** Settings → Secrets and variables → Actions → New repository secret →
+   Name: `ANTHROPIC_API_KEY`, Secret: your `sk-ant-...` key.
+6. **Write permission:** Settings → Actions → General → Workflow permissions → Read and write permissions → Save.
+7. **Email:** add another repository secret: Name `PODCAST_EMAIL`, Secret: your email address.
+   It is not visible in the code, but it does appear in the public RSS feed (platforms need it for verification).
+8. **Cover:** upload a 3000x3000 square image as `docs/cover.jpg`.
+9. **First run:** Actions tab → Daily Podcast → Run workflow. Wait for the green tick (a few minutes).
+10. **GitHub Pages:** Settings → Pages → Branch: `main`, folder: `/docs` → Save.
+11. **Check:** these addresses should open:
+    - `https://USERNAME.github.io/first-boot/feed_tr.xml`
+    - `https://USERNAME.github.io/first-boot/feed_en.xml`
+12. **Connect to platforms (once per language):**
+    - Spotify: creators.spotify.com → add podcast → import via RSS → paste the address → enter the code sent to your email.
+    - Apple: podcastsconnect.apple.com → new show → RSS feed → paste the address.
+    - YouTube Music: YouTube Studio → Create → New podcast → add via RSS.
 
-Bundan sonra her sabah 03:00 UTC'de kendiliğinden çalışır.
+After that it runs on its own every day at 03:00 UTC.
 
-## Ayarlar
+## Settings
 
-- **Ses:** `step3_tts.py` → `VOICES` (İngilizce alternatifleri: `en-GB-LibbyNeural`, `en-GB-MaisieNeural`)
-- **Podcast adı ve açıklaması:** `step4_publish.py` → `PODCASTS`
-- **Haber kaynakları:** `step1_news.py` → `FEEDS`
-- **Saat:** `daily.yml` → `cron` satırı (UTC)
+- **Voices:** `step3_tts.py` → `VOICES`
+- **Podcast name and description:** `step4_publish.py` → `PODCASTS`
+- **News sources:** `step1_news.py` → `FEEDS`
+- **Schedule:** `daily.yml` → `cron` line (UTC)
 
-## Sorun olursa
+## Troubleshooting
 
-Actions sekmesinde kırmızı çarpılı işe tıkla, kırmızı adımı aç, hata mesajını kopyala.
+In the Actions tab, click the run with the red X, open the red step, and copy the error message.
