@@ -1,0 +1,4 @@
+feedparser
+anthropic
+edge-tts
+mutagen
