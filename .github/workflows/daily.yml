@@ -1,1 +1,48 @@
+name: Daily Podcast
 
+on:
+  schedule:
+    - cron: "0 3 * * *"     # every day at 03:00 UTC (Ireland 03:00 in winter, Turkey 06:00)
+  workflow_dispatch:         # allows running it manually as well
+
+permissions:
+  contents: write            # needed to create releases and save files to the repo
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch and rank news
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python step1_news.py
+
+      - name: Write scripts
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python step2_script.py
+
+      - name: Text to speech (free)
+        run: python step3_tts.py
+
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python step4_publish.py
+
+      - name: Save history, scripts and feeds
+        run: |
+          git config user.name "podcast-bot"
+          git config user.email "podcast-bot@users.noreply.github.com"
+          git add history.json scripts/ episodes.json docs/
+          git commit -m "Episode $(date +%F)" || echo "No changes"
+          git push
