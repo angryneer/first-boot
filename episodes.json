@@ -1,0 +1,24 @@
+{
+  "tr": [
+    {
+      "title": "2026-12-06 | Günün Özeti",
+      "guid": "tr-2026-12-06",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-06/2026-12-06_tr.mp3",
+      "pubDate": "Sun, 06 Dec 2026 02:56:14 +0000",
+      "size": 3180960,
+      "duration": "08:50",
+      "description": "Günaydın, First Boot'a hoş geldiniz. Bugün 6 Aralık 2026, Pazar. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce yapay zekâ şirketlerinin internet şifrelemesindeki zayıflıklarla ilgili açıklamasını ele alacağız, ardından FBI'ın otonom yapay zekâ kullanan saldırı uyarısına bakacağız. Sonra kısaca oyun, uzay ve tarayıcı dünyasındaki gelişmelere, güvenlik açıklarına..."
+    }
+  ],
+  "en": [
+    {
+      "title": "2026-12-06 | Daily Briefing",
+      "guid": "en-2026-12-06",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-06/2026-12-06_en.mp3",
+      "pubDate": "Sun, 06 Dec 2026 02:56:14 +0000",
+      "size": 2934576,
+      "duration": "08:09",
+      "description": "Good morning, and welcome to First Boot. It's Sunday, 6 December 2026. Here's your tech and cybersecurity briefing for today.  Today we're covering a joint disclosure from two leading AI companies about weaknesses in internet cryptography, a federal warning about criminals using autonomous AI tools, a new Fortnite mode, a claim about a Chinese space weapon, a planned change to how Google Chrome..."
+    }
+  ]
+}

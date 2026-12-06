@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>First Boot | Türkçe</title>
+    <link>https://angryneer.github.io/first-boot</link>
+    <language>tr</language>
+    <description>Her sabah teknoloji ve siber güvenlik dünyasının en önemli haberleri.</description>
+    <itunes:author>Emrehan</itunes:author>
+    <itunes:owner>
+      <itunes:name>Emrehan</itunes:name>
+      <itunes:email>emrehan.ozyurek@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://angryneer.github.io/first-boot/cover.jpg"/>
+    <itunes:category text="Technology"/>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-06 | Günün Özeti</title>
+      <description>Günaydın, First Boot'a hoş geldiniz. Bugün 6 Aralık 2026, Pazar. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce yapay zekâ şirketlerinin internet şifrelemesindeki zayıflıklarla ilgili açıklamasını ele alacağız, ardından FBI'ın otonom yapay zekâ kullanan saldırı uyarısına bakacağız. Sonra kısaca oyun, uzay ve tarayıcı dünyasındaki gelişmelere, güvenlik açıklarına...</description>
+      <guid isPermaLink="false">tr-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 02:56:14 +0000</pubDate>
+      <enclosure url="https://github.com/angryneer/first-boot/releases/download/ep-2026-12-06/2026-12-06_tr.mp3" length="3180960" type="audio/mpeg"/>
+      <itunes:duration>08:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

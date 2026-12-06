@@ -1,0 +1,15 @@
+{
+  "stories": [
+    "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+    "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+    "Fortnite launches its ‘next era’ with a new way to play",
+    "US official: China tested a new kind of space weapon nobody else has",
+    "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+    "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+    "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+    "Mixpanel discloses new security breach impacting customers"
+  ],
+  "concepts": [
+    "Side-channel attack"
+  ]
+}

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>First Boot</title>
+    <link>https://angryneer.github.io/first-boot</link>
+    <language>en</language>
+    <description>The most important tech and cybersecurity news, every morning.</description>
+    <itunes:author>Emrehan</itunes:author>
+    <itunes:owner>
+      <itunes:name>Emrehan</itunes:name>
+      <itunes:email>emrehan.ozyurek@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://angryneer.github.io/first-boot/cover.jpg"/>
+    <itunes:category text="Technology"/>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-06 | Daily Briefing</title>
+      <description>Good morning, and welcome to First Boot. It's Sunday, 6 December 2026. Here's your tech and cybersecurity briefing for today.  Today we're covering a joint disclosure from two leading AI companies about weaknesses in internet cryptography, a federal warning about criminals using autonomous AI tools, a new Fortnite mode, a claim about a Chinese space weapon, a planned change to how Google Chrome...</description>
+      <guid isPermaLink="false">en-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 02:56:14 +0000</pubDate>
+      <enclosure url="https://github.com/angryneer/first-boot/releases/download/ep-2026-12-06/2026-12-06_en.mp3" length="2934576" type="audio/mpeg"/>
+      <itunes:duration>08:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
