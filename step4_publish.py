@@ -1,6 +1,6 @@
-# step4_publish.py — Ses dosyalarını GitHub Releases'a yükler, RSS akışlarını günceller.
-# Sadece GitHub Actions içinde çalışır (gh komutu ve GITHUB_REPOSITORY gerekir).
-# Çıktı: docs/feed_tr.xml, docs/feed_en.xml, episodes.json
+# step4_publish.py — Uploads the audio files to GitHub Releases and updates the RSS feeds.
+# Runs only inside GitHub Actions (requires the gh command and GITHUB_REPOSITORY).
+# Output: docs/feed_tr.xml, docs/feed_en.xml, episodes.json
 import json, os, subprocess
 from datetime import date, datetime, timezone
 from email.utils import format_datetime
@@ -8,17 +8,18 @@ from xml.sax.saxutils import escape
 
 from mutagen.mp3 import MP3
 
-REPO = os.environ["GITHUB_REPOSITORY"]  # ör. emrehan/first-boot
+REPO = os.environ["GITHUB_REPOSITORY"]  # e.g. emrehan/first-boot
 OWNER, NAME = REPO.split("/")
 SITE = f"https://{OWNER.lower()}.github.io/{NAME}"
 EPISODES_FILE = "episodes.json"
-KEEP = 100  # akışta tutulacak bölüm sayısı
+KEEP = 100  # number of episodes to keep in the feed
 
-# >>> Burayı kendine göre düzenle <<<
+# >>> Edit this section to suit you <<<
+# (The Turkish title/description are shown to Turkish listeners, so they stay in Turkish.)
 PODCASTS = {
     "tr": {"title": "Sabah Paketi",
            "description": "Her sabah teknoloji ve siber güvenlik dünyasının en önemli haberleri.",
-           "language": "tr", "author": "Emrehan", "email": "senin@mailin.com"},
+           "language": "tr", "author": "Emrehan", "email": "emrehan.ozyurek@gmail.com"},
     "en": {"title": "Morning Handshake",
            "description": "The most important tech and cybersecurity news, every morning.",
            "language": "en", "author": "Emrehan", "email": "senin@mailin.com"},
@@ -98,7 +99,7 @@ if __name__ == "__main__":
         })
         with open(f"docs/feed_{lang}.xml", "w", encoding="utf-8") as out:
             out.write(build_feed(lang, data[lang]))
-        print(f"docs/feed_{lang}.xml güncellendi")
+        print(f"docs/feed_{lang}.xml updated")
 
     with open(EPISODES_FILE, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
