@@ -1,5 +1,5 @@
-# step2_script.py — Haberleri seçer ve Türkçe + İngilizce podcast senaryosu yazar.
-# Girdi: news.json   Çıktı: scripts/YYYY-AA-GG_tr.txt, scripts/YYYY-AA-GG_en.txt, history.json
+# step2_script.py — Picks the stories and writes Turkish + English podcast scripts.
+# Input: news.json   Output: scripts/YYYY-MM-DD_tr.txt, scripts/YYYY-MM-DD_en.txt, history.json
 import json, os
 from datetime import date
 
@@ -11,10 +11,31 @@ HISTORY_FILE = "history.json"
 MIN_SCORE, MAX_STORIES, MIN_PER_CAT = 5, 8, 2
 WORDS_PER_MIN = 150
 
-LANG = {
-    "tr": {"name": "Türkçe", "intro": "Günaydın, bugünün teknoloji ve siber güvenlik özeti"},
-    "en": {"name": "English", "intro": "Good morning, here's today's tech and security briefing"},
-}
+LANG = {"tr": {"name": "Turkish"}, "en": {"name": "English"}}
+
+# Month and weekday names, so the date is always correct (not left to the AI)
+TR_MONTHS = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz",
+             "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"]
+TR_DAYS = ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar"]
+EN_MONTHS = ["January", "February", "March", "April", "May", "June", "July",
+             "August", "September", "October", "November", "December"]
+EN_DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+
+
+def opening_line(lang, d):
+    """The fixed first sentence of every episode."""
+    if lang == "tr":
+        return (f"Günaydın, First Boot'a hoş geldiniz. "
+                f"Bugün {d.day} {TR_MONTHS[d.month - 1]} {d.year}, {TR_DAYS[d.weekday()]}. "
+                f"İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.")
+    return (f"Good morning, and welcome to First Boot. "
+            f"It's {EN_DAYS[d.weekday()]}, {d.day} {EN_MONTHS[d.month - 1]} {d.year}. "
+            f"Here's your tech and cybersecurity briefing for today.")
+
+
+def get_text(msg):
+    """Collects only the text parts of the answer (skips thinking blocks)."""
+    return "".join(b.text for b in msg.content if getattr(b, "type", "") == "text").strip()
 
 
 def load_history():
@@ -33,10 +54,10 @@ def select_stories(stories, history):
     seen = set(history["stories"][-200:])
     fresh = [s for s in stories if s["title"] not in seen and s["score"] >= MIN_SCORE]
     picked = []
-    # her kategoriden en az MIN_PER_CAT haber
+    # at least MIN_PER_CAT stories from each category
     for cat in ("security", "tech"):
         picked += [s for s in fresh if s["category"] == cat][:MIN_PER_CAT]
-    # kalan yerleri puana göre doldur
+    # fill the remaining slots by score
     for s in fresh:
         if len(picked) >= MAX_STORIES:
             break
@@ -47,43 +68,45 @@ def select_stories(stories, history):
 
 def pick_concept(history):
     prompt = (
-        "Teknoloji ve siber güvenlik dinleyicileri için bugün anlatılacak tek bir "
-        "kavram öner (ör. fidye yazılımı, sıfırıncı gün açığı). Şunlar daha önce "
-        f"anlatıldı, tekrar etme: {history['concepts'][-60:]}. "
-        "Sadece kavramın İngilizce adını yaz."
+        "Suggest one concept to explain today to a tech and cybersecurity audience "
+        "(e.g. ransomware, zero-day vulnerability). These were already covered, "
+        f"do not repeat them: {history['concepts'][-60:]}. "
+        "Reply with only the concept's name in English."
     )
-    msg = client.messages.create(model=MODEL, max_tokens=50,
+    msg = client.messages.create(model=MODEL, max_tokens=2000,
                                  messages=[{"role": "user", "content": prompt}])
-    return msg.content[0].text.strip()
+    concept = get_text(msg).splitlines()[0].strip() if get_text(msg) else ""
+    return concept or "Phishing"
 
 
-def write_script(lang, stories, concept):
-    minutes = 12 if len(stories) >= 5 else 7  # haber azsa kısa bölüm
+def write_script(lang, stories, concept, today):
+    minutes = 12 if len(stories) >= 5 else 7  # shorter episode on slow news days
     target = minutes * WORDS_PER_MIN
     news = "\n\n".join(
-        f"[{i + 1}] ({s['category']}, {s['coverage']} kaynak) {s['title']}\n"
+        f"[{i + 1}] ({s['category']}, {s['coverage']} sources) {s['title']}\n"
         + "\n".join(f"- {it['source']}: {it['summary']}" for it in s["items"][:3])
         for i, s in enumerate(stories)
-    ) or "(Bugün kayda değer yeni haber yok; bölümü kısa tut ve günün kavramına ağırlık ver.)"
+    ) or "(No significant new stories today; keep the episode short and focus on the concept of the day.)"
 
-    prompt = f"""Sen günlük bir teknoloji ve siber güvenlik podcast'inin sunucususun.
-Dil: {LANG[lang]['name']}. Hedef uzunluk: yaklaşık {target} kelime.
+    prompt = f"""You are the host of a daily tech and cybersecurity podcast called First Boot.
+Write the episode script in {LANG[lang]['name']}. Target length: about {target} words.
 
-Kurallar:
-- "{LANG[lang]['intro']}" benzeri kısa bir açılışla başla.
-- Haberleri verilen sırayla anlat; ilk 2-3 haberi ayrıntılı, diğerlerini kısa anlat.
-- Kaynak metinleri kopyalama, kendi cümlelerinle özetle ve kaynağı adıyla an.
-- Verilmeyen hiçbir bilgiyi uydurma; emin olmadığın şeyi söyleme.
-- Haberlerden sonra "Günün kavramı" bölümünde '{concept}' kavramını
-  herkesin anlayacağı şekilde 1-2 dakikada anlat.
-- Kısa bir kapanışla bitir.
-- Sadece okunacak düz metni yaz: başlık, madde işareti, emoji kullanma.
+Rules:
+- Start with exactly these sentences, word for word: "{opening_line(lang, today)}"
+  Then briefly say what today's episode covers.
+- Cover the stories in the given order; go into detail on the first 2-3, keep the rest brief.
+- Do not copy the source text; summarise in your own words and mention each source by name.
+- Do not invent anything that is not in the material; do not state things you are unsure of.
+- After the news, add a "concept of the day" segment explaining '{concept}'
+  in 1-2 minutes so that anyone can understand it.
+- End with a short sign-off.
+- Write plain text to be read aloud only: no headings, bullet points or emoji.
 
-Haberler:
+Stories:
 {news}"""
-    msg = client.messages.create(model=MODEL, max_tokens=8000,
+    msg = client.messages.create(model=MODEL, max_tokens=16000,
                                  messages=[{"role": "user", "content": prompt}])
-    return msg.content[0].text.strip()
+    return get_text(msg)
 
 
 if __name__ == "__main__":
@@ -92,16 +115,17 @@ if __name__ == "__main__":
     history = load_history()
     picked = select_stories(stories, history)
     concept = pick_concept(history)
-    print(f"{len(picked)} haber seçildi, günün kavramı: {concept}")
+    print(f"Picked {len(picked)} stories, concept of the day: {concept}")
 
-    today = date.today().isoformat()
+    today_date = date.today()
+    today = today_date.isoformat()
     os.makedirs("scripts", exist_ok=True)
     for lang in LANG:
-        text = write_script(lang, picked, concept)
+        text = write_script(lang, picked, concept, today_date)
         path = f"scripts/{today}_{lang}.txt"
         with open(path, "w", encoding="utf-8") as f:
             f.write(text)
-        print(f"{path}: {len(text.split())} kelime")
+        print(f"{path}: {len(text.split())} words")
 
     history["stories"] += [s["title"] for s in picked]
     history["concepts"].append(concept)
