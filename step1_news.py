@@ -1,5 +1,5 @@
-# step1_news.py — Haberleri toplar, aynı olayı anlatanları gruplar, önemine göre sıralar.
-# Çıktı: news.json
+# step1_news.py — Collects news, groups stories about the same event, and ranks them by importance.
+# Output: news.json
 import calendar, json, os, re
 from datetime import datetime, timedelta, timezone
 
@@ -9,7 +9,7 @@ from anthropic import Anthropic
 MODEL = os.environ.get("CLAUDE_MODEL", "claude-haiku-5-5")
 
 FEEDS = [
-    # (kaynak, url, kategori)
+    # (source, url, category)
     ("The Hacker News", "https://feeds.feedburner.com/TheHackersNews", "security"),
     ("BleepingComputer", "https://www.bleepingcomputer.com/feed/", "security"),
     ("Krebs on Security", "https://krebsonsecurity.com/feed/", "security"),
@@ -21,6 +21,11 @@ FEEDS = [
 ]
 
 
+def get_text(msg):
+    """Collects only the text parts of the answer (skips thinking blocks)."""
+    return "".join(b.text for b in msg.content if getattr(b, "type", "") == "text").strip()
+
+
 def fetch_news(hours=24):
     cutoff = datetime.now(timezone.utc) - timedelta(hours=hours)
     items = []
@@ -28,7 +33,7 @@ def fetch_news(hours=24):
         try:
             entries = feedparser.parse(url).entries
         except Exception as e:
-            print(f"[uyarı] {source} okunamadı: {e}")
+            print(f"[warning] Could not read {source}: {e}")
             continue
         for e in entries:
             t = e.get("published_parsed") or e.get("updated_parsed")
@@ -52,7 +57,7 @@ def words(s):
 
 
 def cluster(items, threshold=0.35):
-    """Aynı olayı anlatan haberleri gruplar."""
+    """Groups news items that cover the same event."""
     clusters = []
     for it in items:
         w = words(it["title"])
@@ -74,21 +79,22 @@ def cluster(items, threshold=0.35):
 
 
 def ai_scores(stories):
-    client = Anthropic()  # ANTHROPIC_API_KEY ortam değişkeninden okunur
+    client = Anthropic()  # reads ANTHROPIC_API_KEY from the environment
     listing = "\n".join(f"{i}. {s['title']}" for i, s in enumerate(stories))
     prompt = (
-        "Aşağıdaki teknoloji ve siber güvenlik haberlerini, genel kamuoyunda "
-        "yaratacağı ilgi ve etkiye göre 1-10 arası puanla. Geniş kitleleri etkileyen "
-        "olaylar, büyük saldırılar ve çok beklenen lansmanlar yüksek puan alsın. "
-        'Sadece JSON döndür: {"0": 7, "1": 3, ...}\n\n' + listing
+        "Score each of the following tech and cybersecurity headlines from 1 to 10 "
+        "based on how much public interest and impact it is likely to generate. "
+        "Events affecting large numbers of people, major attacks and highly anticipated "
+        "launches should score high. "
+        'Return only JSON: {"0": 7, "1": 3, ...}\n\n' + listing
     )
-    msg = client.messages.create(model=MODEL, max_tokens=3000,
+    msg = client.messages.create(model=MODEL, max_tokens=8000,
                                  messages=[{"role": "user", "content": prompt}])
-    text = msg.content[0].text
+    text = get_text(msg)
     try:
         return json.loads(text[text.find("{"): text.rfind("}") + 1])
     except json.JSONDecodeError:
-        print("[uyarı] Puanlar okunamadı, herkese 5 verildi.")
+        print("[warning] Could not read scores; every story gets 5.")
         return {}
 
 
@@ -98,7 +104,7 @@ def rank(stories):
     scores = ai_scores(stories)
     for i, s in enumerate(stories):
         s["ai_score"] = int(scores.get(str(i), 5))
-        # yapay zekâ puanı ağırlıklı, her ek kaynak +1.5 bonus
+        # AI score weighted most; each extra source adds a +1.5 bonus
         s["score"] = s["ai_score"] + 1.5 * (s["coverage"] - 1)
     return sorted(stories, key=lambda s: s["score"], reverse=True)
 
@@ -107,6 +113,6 @@ if __name__ == "__main__":
     stories = rank(cluster(fetch_news()))
     with open("news.json", "w", encoding="utf-8") as f:
         json.dump(stories, f, ensure_ascii=False, indent=2)
-    print(f"{len(stories)} haber grubu bulundu. İlk 10:")
+    print(f"Found {len(stories)} story groups. Top 10:")
     for s in stories[:10]:
-        print(f"  {s['score']:.1f} [{s['category']}] ({s['coverage']} kaynak) {s['title']}")
+        print(f"  {s['score']:.1f} [{s['category']}] ({s['coverage']} sources) {s['title']}")
