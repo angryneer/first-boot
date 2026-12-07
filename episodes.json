@@ -1,6 +1,15 @@
 {
   "tr": [
     {
+      "title": "2026-12-07 | Günün Özeti",
+      "guid": "tr-2026-12-07",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-07/2026-12-07_tr.mp3",
+      "pubDate": "Mon, 07 Dec 2026 06:08:44 +0000",
+      "size": 2566368,
+      "duration": "07:07",
+      "description": "Günaydın, First Boot'a hoş geldiniz. Bugün 7 Aralık 2026, Pazartesi. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugün bölümde önce teknoloji dünyasından birkaç haberi ele alacağız. Ardından siber güvenlik tarafında yaşanan saldırı ve veri ihlali haberlerine geçeceğiz. Bölümün sonunda da bugünkü kavram olarak Spectre'i, yani işlemcilerde ortaya çıkan ünlü güvenlik açığını,..."
+    },
+    {
       "title": "2026-12-06 | Günün Özeti",
       "guid": "tr-2026-12-06",
       "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-06/2026-12-06_tr.mp3",
@@ -11,6 +20,15 @@
     }
   ],
   "en": [
+    {
+      "title": "2026-12-07 | Daily Briefing",
+      "guid": "en-2026-12-07",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-07/2026-12-07_en.mp3",
+      "pubDate": "Mon, 07 Dec 2026 06:08:44 +0000",
+      "size": 2329632,
+      "duration": "06:28",
+      "description": "Good morning, and welcome to First Boot. It's Monday, 7 December 2026. Here's your tech and cybersecurity briefing for today.  Today we'll walk through eight stories, from a report on how government money may have been spent on White House projects, to a possible new kind of app store, to a warning from the FBI about AI-powered attacks. We'll also cover a major health data breach, a crackdown on..."
+    },
     {
       "title": "2026-12-06 | Daily Briefing",
       "guid": "en-2026-12-06",
