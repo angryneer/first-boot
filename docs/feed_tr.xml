@@ -14,6 +14,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-08 | Günün Özeti</title>
+      <description>Günaydın, First Boot'a hoş geldiniz. Bugün 8 Aralık 2026, Salı. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce siber güvenlik başlıklarına bakacağız. Yemek siparişi platformu DoorDash'in iddia edilen veri ihlali, Microsoft Exchange'deki kritik bir açığa karşı CISA'nın uyarısı ve NASA'nın yeni Roman Uzay Teleskobu'ndan gelen ilk görüntüler bugünün öne çıkan...</description>
+      <guid isPermaLink="false">tr-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 09:37:45 +0000</pubDate>
+      <enclosure url="https://github.com/angryneer/first-boot/releases/download/ep-2026-12-08/2026-12-08_tr.mp3" length="3053952" type="audio/mpeg"/>
+      <itunes:duration>08:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-07 | Günün Özeti</title>
       <description>Günaydın, First Boot'a hoş geldiniz. Bugün 7 Aralık 2026, Pazartesi. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugün bölümde önce teknoloji dünyasından birkaç haberi ele alacağız. Ardından siber güvenlik tarafında yaşanan saldırı ve veri ihlali haberlerine geçeceğiz. Bölümün sonunda da bugünkü kavram olarak Spectre'i, yani işlemcilerde ortaya çıkan ünlü güvenlik açığını,...</description>
       <guid isPermaLink="false">tr-2026-12-07</guid>
