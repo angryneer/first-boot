@@ -23,11 +23,20 @@
     "Woolworths shuts down website, online shopping after new breach",
     "LG Energy Solution cyberattack disrupts global production",
     "274 Million Emails Potentially Impacted by DoorDash Data Breach",
-    "Tesla, SpaceX call off merger over disagreements on valuation"
+    "Tesla, SpaceX call off merger over disagreements on valuation",
+    "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+    "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+    "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+    "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+    "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+    "Australia Post Data Breach Impacts 5.3 Million People",
+    "Google’s Nano Banana 3 adds layers to take on pro image editing",
+    "Vevo is shutting down"
   ],
   "concepts": [
     "Side-channel attack",
     "Spectre",
-    "Rowhammer"
+    "Rowhammer",
+    "Return-oriented programming"
   ]
 }

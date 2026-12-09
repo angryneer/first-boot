@@ -1,6 +1,15 @@
 {
   "tr": [
     {
+      "title": "2026-12-09 | Günün Özeti",
+      "guid": "tr-2026-12-09",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-09/2026-12-09_tr.mp3",
+      "pubDate": "Wed, 09 Dec 2026 15:42:59 +0000",
+      "size": 3112416,
+      "duration": "08:38",
+      "description": "Günaydın, First Boot'a hoş geldiniz. Bugün 9 Aralık 2026, Çarşamba. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugün bölümde önce yapay zekâ şirketi Anthropic'in Claude modelleriyle ilgili yeni bir kararını konuşacağız. Ardından Microsoft'un aylık güvenlik yamalarını ve Exchange sunucuları için açıklanan bir sıfır gün açığını ele alacağız. Üçüncü olarak, IIS sunucularını..."
+    },
+    {
       "title": "2026-12-08 | Günün Özeti",
       "guid": "tr-2026-12-08",
       "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-08/2026-12-08_tr.mp3",
@@ -29,6 +38,15 @@
     }
   ],
   "en": [
+    {
+      "title": "2026-12-09 | Daily Briefing",
+      "guid": "en-2026-12-09",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-09/2026-12-09_en.mp3",
+      "pubDate": "Wed, 09 Dec 2026 15:42:59 +0000",
+      "size": 2572272,
+      "duration": "07:08",
+      "description": "Good morning, and welcome to First Boot. It's Wednesday, 9 December 2026. Here's your tech and cybersecurity briefing for today.  Today we start with a new AI safety rule from Anthropic, then look at Microsoft's large December security update and a serious new flaw in its web server software that attackers are already trying to use. We'll also cover a data breach at Australia Post, a new image..."
+    },
     {
       "title": "2026-12-08 | Daily Briefing",
       "guid": "en-2026-12-08",
