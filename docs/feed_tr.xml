@@ -14,6 +14,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-10 | Günün Özeti</title>
+      <description>Günaydın, First Boot'a hoş geldiniz. Bugün 10 Aralık 2026, Perşembe. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce güvenlik açıklarını ve saldırıları ele alacağız, ardından Nvidia'nın CEO'su Jensen Huang'ın maaşına ve Apple'ın yeni ödeme programına bakacağız. Bölümün sonunda da bugünün kavramını, yani oltalama anlamına gelen phishing'i anlatacağız.  Haberlere...</description>
+      <guid isPermaLink="false">tr-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 17:27:59 +0000</pubDate>
+      <enclosure url="https://github.com/angryneer/first-boot/releases/download/ep-2026-12-10/2026-12-10_tr.mp3" length="3062160" type="audio/mpeg"/>
+      <itunes:duration>08:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-09 | Günün Özeti</title>
       <description>Günaydın, First Boot'a hoş geldiniz. Bugün 9 Aralık 2026, Çarşamba. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugün bölümde önce yapay zekâ şirketi Anthropic'in Claude modelleriyle ilgili yeni bir kararını konuşacağız. Ardından Microsoft'un aylık güvenlik yamalarını ve Exchange sunucuları için açıklanan bir sıfır gün açığını ele alacağız. Üçüncü olarak, IIS sunucularını...</description>
       <guid isPermaLink="false">tr-2026-12-09</guid>

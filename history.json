@@ -31,12 +31,21 @@
     "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
     "Australia Post Data Breach Impacts 5.3 Million People",
     "Google’s Nano Banana 3 adds layers to take on pro image editing",
-    "Vevo is shutting down"
+    "Vevo is shutting down",
+    "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+    "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+    "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+    "Fortinet warns of critical FortiManager flaw exploited in attacks",
+    "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time",
+    "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+    "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+    "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw"
   ],
   "concepts": [
     "Side-channel attack",
     "Spectre",
     "Rowhammer",
-    "Return-oriented programming"
+    "Return-oriented programming",
+    "Phishing"
   ]
 }

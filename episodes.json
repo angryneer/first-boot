@@ -1,6 +1,15 @@
 {
   "tr": [
     {
+      "title": "2026-12-10 | Günün Özeti",
+      "guid": "tr-2026-12-10",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-10/2026-12-10_tr.mp3",
+      "pubDate": "Thu, 10 Dec 2026 17:27:59 +0000",
+      "size": 3062160,
+      "duration": "08:30",
+      "description": "Günaydın, First Boot'a hoş geldiniz. Bugün 10 Aralık 2026, Perşembe. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce güvenlik açıklarını ve saldırıları ele alacağız, ardından Nvidia'nın CEO'su Jensen Huang'ın maaşına ve Apple'ın yeni ödeme programına bakacağız. Bölümün sonunda da bugünün kavramını, yani oltalama anlamına gelen phishing'i anlatacağız.  Haberlere..."
+    },
+    {
       "title": "2026-12-09 | Günün Özeti",
       "guid": "tr-2026-12-09",
       "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-09/2026-12-09_tr.mp3",
@@ -38,6 +47,15 @@
     }
   ],
   "en": [
+    {
+      "title": "2026-12-10 | Daily Briefing",
+      "guid": "en-2026-12-10",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-10/2026-12-10_en.mp3",
+      "pubDate": "Thu, 10 Dec 2026 17:27:59 +0000",
+      "size": 2987424,
+      "duration": "08:17",
+      "description": "Good morning, and welcome to First Boot. It's Thursday, 10 December 2026. Here's your tech and cybersecurity briefing for today.  Today we start with a zero-day flaw in Cisco's email security appliances that attackers are already using. Then we look at AI-linked attacks on US state unemployment systems, a pay decision at Nvidia, and a run of fresh vulnerabilities in widely used server software...."
+    },
     {
       "title": "2026-12-09 | Daily Briefing",
       "guid": "en-2026-12-09",
