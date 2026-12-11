@@ -14,6 +14,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-11 | Daily Briefing</title>
+      <description>Good morning, and welcome to First Boot. It's Friday, 11 December 2026. Here's your tech and cybersecurity briefing for today.  Today we'll cover a busy day in security, with a breach of a major US military cyber unit, an emergency Microsoft patch, and a data breach at the FBI. We'll also look at a Windows flaw being exploited at scale, a GitHub update, a SharePoint zero-day, and a government...</description>
+      <guid isPermaLink="false">en-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 18:52:07 +0000</pubDate>
+      <enclosure url="https://github.com/angryneer/first-boot/releases/download/ep-2026-12-11/2026-12-11_en.mp3" length="2871360" type="audio/mpeg"/>
+      <itunes:duration>07:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-10 | Daily Briefing</title>
       <description>Good morning, and welcome to First Boot. It's Thursday, 10 December 2026. Here's your tech and cybersecurity briefing for today.  Today we start with a zero-day flaw in Cisco's email security appliances that attackers are already using. Then we look at AI-linked attacks on US state unemployment systems, a pay decision at Nvidia, and a run of fresh vulnerabilities in widely used server software....</description>
       <guid isPermaLink="false">en-2026-12-10</guid>

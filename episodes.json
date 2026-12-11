@@ -1,6 +1,15 @@
 {
   "tr": [
     {
+      "title": "2026-12-11 | Günün Özeti",
+      "guid": "tr-2026-12-11",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-11/2026-12-11_tr.mp3",
+      "pubDate": "Fri, 11 Dec 2026 18:52:07 +0000",
+      "size": 3174336,
+      "duration": "08:49",
+      "description": "Günaydın, First Boot'a hoş geldiniz. Bugün 11 Aralık 2026, Cuma. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce ABD askeri siber birliğini hedef alan bir ihlal haberini, ardından Microsoft'un IIS sunucularındaki yeni bir açığa yönelik acil yamasını ve FBI'ın yaşadığı veri sızıntısını ele alacağız. Sonra Windows'taki kitlesel sömürü, The Witcher 4 fragmanı,..."
+    },
+    {
       "title": "2026-12-10 | Günün Özeti",
       "guid": "tr-2026-12-10",
       "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-10/2026-12-10_tr.mp3",
@@ -47,6 +56,15 @@
     }
   ],
   "en": [
+    {
+      "title": "2026-12-11 | Daily Briefing",
+      "guid": "en-2026-12-11",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-11/2026-12-11_en.mp3",
+      "pubDate": "Fri, 11 Dec 2026 18:52:07 +0000",
+      "size": 2871360,
+      "duration": "07:58",
+      "description": "Good morning, and welcome to First Boot. It's Friday, 11 December 2026. Here's your tech and cybersecurity briefing for today.  Today we'll cover a busy day in security, with a breach of a major US military cyber unit, an emergency Microsoft patch, and a data breach at the FBI. We'll also look at a Windows flaw being exploited at scale, a GitHub update, a SharePoint zero-day, and a government..."
+    },
     {
       "title": "2026-12-10 | Daily Briefing",
       "guid": "en-2026-12-10",

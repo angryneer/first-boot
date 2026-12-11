@@ -39,13 +39,22 @@
     "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time",
     "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
     "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-    "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw"
+    "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+    "Hackers reportedly breach US Cyber Command, target Pentagon",
+    "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+    "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+    "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+    "The Witcher 4'ün Yeni Fragmanı Yayınlandı: Lady Gaga Sürprizi",
+    "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+    "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+    "Czech government shuts down IT systems to contain cyberattack"
   ],
   "concepts": [
     "Side-channel attack",
     "Spectre",
     "Rowhammer",
     "Return-oriented programming",
-    "Phishing"
+    "Phishing",
+    "Fuzzing"
   ]
 }
