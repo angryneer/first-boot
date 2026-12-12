@@ -47,7 +47,15 @@
     "The Witcher 4'ün Yeni Fragmanı Yayınlandı: Lady Gaga Sürprizi",
     "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
     "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-    "Czech government shuts down IT systems to contain cyberattack"
+    "Czech government shuts down IT systems to contain cyberattack",
+    "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+    "Ryanair data breach at payment provider impacts 500,000 passengers",
+    "Why the SpaceX-Tesla merger fell apart",
+    "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+    "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "OpenAI’s new water and power numbers are missing the big picture",
+    "Ledger tells Taproot users to move funds"
   ],
   "concepts": [
     "Side-channel attack",
@@ -55,6 +63,7 @@
     "Rowhammer",
     "Return-oriented programming",
     "Phishing",
-    "Fuzzing"
+    "Fuzzing",
+    "Sandboxing"
   ]
 }

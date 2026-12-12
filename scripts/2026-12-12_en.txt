@@ -1,0 +1,35 @@
+Good morning, and welcome to First Boot. It's Saturday, 12 December 2026. Here's your tech and cybersecurity briefing for today.
+
+Today we'll start with a hardware wallet flaw that puts private keys at risk, then look at a data breach at an airline's payment provider, a surprising end to a proposed merger in Elon Musk's companies, and more. We'll finish with our concept of the day, which this time is sandboxing.
+
+Let's get into the news.
+
+First, the most urgent story for anyone holding bitcoin. The hardware wallet maker Ledger has said that a flaw in its devices can allow an attacker to work out a private key once that key has signed enough transactions. Private keys are the secret numbers that prove ownership of funds, so a leak of one is serious. According to The Hacker News, the problem affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0. The same flaw also touches seven other apps that run on the devices, which is where the eight apps in the headline come from. Ledger says updates are available. Anyone at risk is advised to install the update and then move their funds. That last step matters, because updating the software alone does not change keys that may already have been exposed. If you use a Ledger device, check which app version you are running today, and treat this as a priority rather than a note for later.
+
+Second, Irish airline Ryanair has disclosed a data breach affecting roughly 500,000 passengers. BleepingComputer reports that the breach did not happen inside Ryanair's own systems. It happened at a third-party payment service provider called APEXX, which handles payments for the airline. The personal information exposed belongs to passengers, and the story shows how a company's security depends on every supplier it trusts with customer data. If you have booked with Ryanair, it is sensible to watch for unusual messages that mention your booking or payment, and to be cautious about any emails or calls that ask for card details or passwords.
+
+Third, a story from the tech world rather than security. The Verge has published a conversation between its host and Sean O'Kane, a former Verge reporter who has just joined The Wall Street Journal to cover Tesla. They discuss the proposed merger between SpaceX and Tesla, which was called off abruptly just as many people believed a deal was close. The merger was one of the bigger surprises in Musk's business empire in a while. The material I have does not explain the reasons behind the collapse, so I won't guess at them. If you want the full picture, the Verge conversation is the place to hear it from O'Kane directly.
+
+Now, a few shorter items.
+
+Ars Technica reports that Voyager 1 is now more than one light-day from Earth, which means a radio signal takes more than a full day to travel between the two. The spacecraft stopped communicating, and NASA tried turning it off and on again. The source I have describes that attempt but does not give the result, so I can't tell you whether it worked. It is a striking reminder of how far that probe has travelled since its launch decades ago.
+
+Next, HashiCorp, the company behind the infrastructure tool Terraform, which is now owned by IBM. According to The Hacker News, the company has confirmed that a breach of its hosted HCP Terraform service affected some customers. HashiCorp describes them as a small subset and says it has contacted them directly. The service has been offline since Wednesday, when the company reported unauthorized access to it. At the time of the report, the incident page still showed a full outage, with no date given for restoration. If your team relies on HCP Terraform, this is a situation to follow closely, and to check the company's own updates for anything relevant to your account.
+
+Also from The Hacker News, Microsoft has published details of a Windows backdoor called ShadowWraith. Microsoft says attackers suspected of belonging to Russia's Turla espionage group are using it. What makes it unusual is that the backdoor compiles and runs C# source code sent by its operators, and it does this in memory on an infected machine. Because the code arrives from the operators after infection, the backdoor's behaviour is not fixed in the file itself. That makes it harder to spot by looking at the file alone.
+
+Finally, The Verge has criticised a new report from OpenAI about the environmental footprint of its services. OpenAI says a single ChatGPT query uses a median of 0.33 watt-hours of energy, which The Verge compares to roughly 15 seconds of television. The Verge argues that this framing misses the bigger picture, namely the effects that data centres have on the communities around them. The report uses a small, personal unit, and the critique is that the real questions are about local water and power demand.
+
+Before the concept, a quick follow-up on the Ledger story. In a post on X, Ledger told users that if they use Bitcoin Taproot addresses and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, they should treat the whole account as compromised. The Verge reports that this confirms the flaw affecting older versions of the app. So if this is you, update and move your funds now.
+
+And now our concept of the day: sandboxing.
+
+Sandboxing is a way of running untrusted or risky software in a closed-off environment, so that if something goes wrong, the damage stays contained. The name comes from a children's sandpit: the sand is fenced in, and whatever happens inside it stays there.
+
+Imagine you download a file from the internet and you are not sure whether it is safe. Opening it directly on your computer is a gamble, because if it contains something harmful, that harm could reach your files, your passwords, or your whole network. A sandbox gives you a separate space, a kind of walled-off copy of the environment, where the program can run. It can read and write files inside that space, but it cannot reach the rest of the system. You can watch what it does, see whether it tries to change settings or contact strange addresses, and then decide whether to trust it. When you are finished, you can throw the sandbox away, and the outside world is untouched.
+
+Sandboxing shows up in many places. Web browsers use it to keep each website's code separated, so a problem on one page is less likely to spread to others. Security researchers use it to study malware safely. Some email services and antivirus tools open suspicious attachments in a sandbox before they reach you. Mobile phone apps are also typically restricted in a similar way, so one app cannot freely read another app's data.
+
+The key idea is containment. You accept that you cannot always know in advance whether something is safe, so you limit what it can touch while you find out. It is not perfect, because clever attackers sometimes find ways out of a sandbox, but it remains one of the most useful ideas in modern security.
+
+That's our concept of the day. Thanks for listening to First Boot. Stay updated, check your wallets and your accounts, and we'll see you on Monday.

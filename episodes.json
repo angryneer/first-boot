@@ -1,6 +1,15 @@
 {
   "tr": [
     {
+      "title": "2026-12-12 | Günün Özeti",
+      "guid": "tr-2026-12-12",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-12/2026-12-12_tr.mp3",
+      "pubDate": "Sat, 12 Dec 2026 17:33:59 +0000",
+      "size": 2954160,
+      "duration": "08:12",
+      "description": "Günaydın, First Boot'a hoş geldiniz. Bugün 12 Aralık 2026, Cumartesi. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugün bölümde önce kripto cüzdan üreticisi Ledger'daki imza hatasından başlayarak, ardından bir havayolunun veri ihlalini, SpaceX ile Tesla arasındaki birleşme planının neden suya düştüğünü ve Voyager 1 uzay aracının yaşadığı iletişim sorununu konuşacağız. Ardından..."
+    },
+    {
       "title": "2026-12-11 | Günün Özeti",
       "guid": "tr-2026-12-11",
       "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-11/2026-12-11_tr.mp3",
@@ -56,6 +65,15 @@
     }
   ],
   "en": [
+    {
+      "title": "2026-12-12 | Daily Briefing",
+      "guid": "en-2026-12-12",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-12/2026-12-12_en.mp3",
+      "pubDate": "Sat, 12 Dec 2026 17:33:59 +0000",
+      "size": 2479392,
+      "duration": "06:53",
+      "description": "Good morning, and welcome to First Boot. It's Saturday, 12 December 2026. Here's your tech and cybersecurity briefing for today.  Today we'll start with a hardware wallet flaw that puts private keys at risk, then look at a data breach at an airline's payment provider, a surprising end to a proposed merger in Elon Musk's companies, and more. We'll finish with our concept of the day, which this..."
+    },
     {
       "title": "2026-12-11 | Daily Briefing",
       "guid": "en-2026-12-11",
