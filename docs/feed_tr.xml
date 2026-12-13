@@ -14,6 +14,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-13 | Günün Özeti</title>
+      <description>Günaydın, First Boot'a hoş geldiniz. Bugün 13 Aralık 2026, Pazar. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde oyun dünyasındaki bir veri sızıntısından yapay zekâ araçlarının siber saldırılardaki rolüne, bir DNS servisinin Belçika'daki kararından Çin bağlantılı bir casus grubunun kampanyasına kadar birkaç başlığa bakacağız. Sonunda da bu hafta öne çıkan bir kavramı,...</description>
+      <guid isPermaLink="false">tr-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 16:51:30 +0000</pubDate>
+      <enclosure url="https://github.com/angryneer/first-boot/releases/download/ep-2026-12-13/2026-12-13_tr.mp3" length="2987424" type="audio/mpeg"/>
+      <itunes:duration>08:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-12 | Günün Özeti</title>
       <description>Günaydın, First Boot'a hoş geldiniz. Bugün 12 Aralık 2026, Cumartesi. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugün bölümde önce kripto cüzdan üreticisi Ledger'daki imza hatasından başlayarak, ardından bir havayolunun veri ihlalini, SpaceX ile Tesla arasındaki birleşme planının neden suya düştüğünü ve Voyager 1 uzay aracının yaşadığı iletişim sorununu konuşacağız. Ardından...</description>
       <guid isPermaLink="false">tr-2026-12-12</guid>
