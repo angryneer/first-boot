@@ -1,6 +1,15 @@
 {
   "tr": [
     {
+      "title": "2026-12-14 | Günün Özeti",
+      "guid": "tr-2026-12-14",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-14/2026-12-14_tr.mp3",
+      "pubDate": "Mon, 14 Dec 2026 18:10:34 +0000",
+      "size": 3570192,
+      "duration": "09:55",
+      "description": "Günaydın, First Boot'a hoş geldiniz. Bugün 14 Aralık 2026, Pazartesi. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde uluslararası kolluk operasyonunun fidye yazılımı çetesi Akira'ya yönelik darbesini, Deloitte'un çalışan bordro verilerini etkileyen veri ihlalini ve Microsoft web sunucularındaki bir güvenlik açığıyla bağlantılı olduğu söylenen hükümet sitesi..."
+    },
+    {
       "title": "2026-12-13 | Günün Özeti",
       "guid": "tr-2026-12-13",
       "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-13/2026-12-13_tr.mp3",
@@ -74,6 +83,15 @@
     }
   ],
   "en": [
+    {
+      "title": "2026-12-14 | Daily Briefing",
+      "guid": "en-2026-12-14",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-14/2026-12-14_en.mp3",
+      "pubDate": "Mon, 14 Dec 2026 18:10:34 +0000",
+      "size": 2866608,
+      "duration": "07:57",
+      "description": "Good morning, and welcome to First Boot. It's Monday, 14 December 2026. Here's your tech and cybersecurity briefing for today.  Today we start with a major international police operation against the Akira ransomware gang, then look at a data breach at the consulting firm Deloitte and a new wave of attacks on US government websites. After those, we'll cover a global outage at Meta, a phishing..."
+    },
     {
       "title": "2026-12-13 | Daily Briefing",
       "guid": "en-2026-12-13",

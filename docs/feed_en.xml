@@ -14,6 +14,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-14 | Daily Briefing</title>
+      <description>Good morning, and welcome to First Boot. It's Monday, 14 December 2026. Here's your tech and cybersecurity briefing for today.  Today we start with a major international police operation against the Akira ransomware gang, then look at a data breach at the consulting firm Deloitte and a new wave of attacks on US government websites. After those, we'll cover a global outage at Meta, a phishing...</description>
+      <guid isPermaLink="false">en-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 18:10:34 +0000</pubDate>
+      <enclosure url="https://github.com/angryneer/first-boot/releases/download/ep-2026-12-14/2026-12-14_en.mp3" length="2866608" type="audio/mpeg"/>
+      <itunes:duration>07:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-13 | Daily Briefing</title>
       <description>Good morning, and welcome to First Boot. It's Sunday, 13 December 2026. Here's your tech and cybersecurity briefing for today.  Today we start with a data breach at an online game, then look at a report about OpenAI's revenue, and a research experiment that used video games to disrupt AI hacking agents. After that come a few shorter stories: a DNS service withdrawing from Belgium, a China-linked...</description>
       <guid isPermaLink="false">en-2026-12-13</guid>
