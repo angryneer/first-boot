@@ -1,6 +1,15 @@
 {
   "tr": [
     {
+      "title": "2026-12-15 | Günün Özeti",
+      "guid": "tr-2026-12-15",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-15/2026-12-15_tr.mp3",
+      "pubDate": "Tue, 15 Dec 2026 22:21:20 +0000",
+      "size": 2975616,
+      "duration": "08:15",
+      "description": "Günaydın, First Boot'a hoş geldiniz. Bugün 15 Aralık 2026, Salı. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce birkaç yeni siber saldırı ve güvenlik açığı haberine bakacağız. Ardından otomotiv ve yarı iletken tarafında iki teknoloji haberini ele alacağız, sonra da Woolworths ve Redsys gibi veri ve operasyon kesintisi yaşayan kuruluşlara değineceğiz. Haberlerin..."
+    },
+    {
       "title": "2026-12-14 | Günün Özeti",
       "guid": "tr-2026-12-14",
       "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-14/2026-12-14_tr.mp3",
@@ -83,6 +92,15 @@
     }
   ],
   "en": [
+    {
+      "title": "2026-12-15 | Daily Briefing",
+      "guid": "en-2026-12-15",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-15/2026-12-15_en.mp3",
+      "pubDate": "Tue, 15 Dec 2026 22:21:20 +0000",
+      "size": 2842416,
+      "duration": "07:53",
+      "description": "Good morning, and welcome to First Boot. It's Tuesday, 15 December 2026. Here's your tech and cybersecurity briefing for today.  Today we start with three security stories in more depth: a suspected AI agent exploiting a critical Citrix flaw, a self-spreading worm hitting Microsoft IIS servers, and the European Union's approval of Tesla's driving software. After that, we'll run through a few more..."
+    },
     {
       "title": "2026-12-14 | Daily Briefing",
       "guid": "en-2026-12-14",

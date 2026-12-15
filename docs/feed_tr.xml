@@ -14,6 +14,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-15 | Günün Özeti</title>
+      <description>Günaydın, First Boot'a hoş geldiniz. Bugün 15 Aralık 2026, Salı. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce birkaç yeni siber saldırı ve güvenlik açığı haberine bakacağız. Ardından otomotiv ve yarı iletken tarafında iki teknoloji haberini ele alacağız, sonra da Woolworths ve Redsys gibi veri ve operasyon kesintisi yaşayan kuruluşlara değineceğiz. Haberlerin...</description>
+      <guid isPermaLink="false">tr-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 22:21:20 +0000</pubDate>
+      <enclosure url="https://github.com/angryneer/first-boot/releases/download/ep-2026-12-15/2026-12-15_tr.mp3" length="2975616" type="audio/mpeg"/>
+      <itunes:duration>08:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-14 | Günün Özeti</title>
       <description>Günaydın, First Boot'a hoş geldiniz. Bugün 14 Aralık 2026, Pazartesi. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde uluslararası kolluk operasyonunun fidye yazılımı çetesi Akira'ya yönelik darbesini, Deloitte'un çalışan bordro verilerini etkileyen veri ihlalini ve Microsoft web sunucularındaki bir güvenlik açığıyla bağlantılı olduğu söylenen hükümet sitesi...</description>
       <guid isPermaLink="false">tr-2026-12-14</guid>

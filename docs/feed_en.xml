@@ -14,6 +14,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-15 | Daily Briefing</title>
+      <description>Good morning, and welcome to First Boot. It's Tuesday, 15 December 2026. Here's your tech and cybersecurity briefing for today.  Today we start with three security stories in more depth: a suspected AI agent exploiting a critical Citrix flaw, a self-spreading worm hitting Microsoft IIS servers, and the European Union's approval of Tesla's driving software. After that, we'll run through a few more...</description>
+      <guid isPermaLink="false">en-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 22:21:20 +0000</pubDate>
+      <enclosure url="https://github.com/angryneer/first-boot/releases/download/ep-2026-12-15/2026-12-15_en.mp3" length="2842416" type="audio/mpeg"/>
+      <itunes:duration>07:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-14 | Daily Briefing</title>
       <description>Good morning, and welcome to First Boot. It's Monday, 14 December 2026. Here's your tech and cybersecurity briefing for today.  Today we start with a major international police operation against the Akira ransomware gang, then look at a data breach at the consulting firm Deloitte and a new wave of attacks on US government websites. After those, we'll cover a global outage at Meta, a phishing...</description>
       <guid isPermaLink="false">en-2026-12-14</guid>
