@@ -79,7 +79,15 @@
     "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
     "Woolworths reports $180 million sales loss after cyberattacks",
     "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
-    "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs"
+    "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+    "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+    "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+    "States sue AI giants to halt ‘ultrahazardous’ AI development",
+    "Avengers: Doomsday’s post-credits scene is exclusive to ‘Infinity Vision’",
+    "Tesla’nın Otonom Sürüş Sistemi Avrupa Birliği’nden Onay Aldı",
+    "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+    "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+    "Allstate blames service disruptions on AI-driven cyberattacks"
   ],
   "concepts": [
     "Side-channel attack",
@@ -91,6 +99,7 @@
     "Sandboxing",
     "Homomorphic encryption",
     "Supply chain attack",
-    "Certificate pinning"
+    "Certificate pinning",
+    "Kerberoasting"
   ]
 }

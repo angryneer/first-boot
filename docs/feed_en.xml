@@ -14,6 +14,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-16 | Daily Briefing</title>
+      <description>Good morning, and welcome to First Boot. It's Wednesday, 16 December 2026. Here's your tech and cybersecurity briefing for today.  Today we start with an actively exploited SAP flaw that carries the highest possible severity score. Then we look at four American states suing some of the biggest AI companies, followed by a round of shorter stories covering a movie, a self-driving system in Europe,...</description>
+      <guid isPermaLink="false">en-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 13:51:33 +0000</pubDate>
+      <enclosure url="https://github.com/angryneer/first-boot/releases/download/ep-2026-12-16/2026-12-16_en.mp3" length="2948112" type="audio/mpeg"/>
+      <itunes:duration>08:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-15 | Daily Briefing</title>
       <description>Good morning, and welcome to First Boot. It's Tuesday, 15 December 2026. Here's your tech and cybersecurity briefing for today.  Today we start with three security stories in more depth: a suspected AI agent exploiting a critical Citrix flaw, a self-spreading worm hitting Microsoft IIS servers, and the European Union's approval of Tesla's driving software. After that, we'll run through a few more...</description>
       <guid isPermaLink="false">en-2026-12-15</guid>
