@@ -14,6 +14,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-17 | Daily Briefing</title>
+      <description>Good morning, and welcome to First Boot. It's Thursday, 17 December 2026. Here's your tech and cybersecurity briefing for today.  Today we're looking at a breach of a U.S. Justice Department emergency alert system, a maximum-severity Cisco firewall flaw that attackers are already using, and a critical Fortinet web application firewall bug that lets attackers plant administrator backdoors. We'll...</description>
+      <guid isPermaLink="false">en-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 09:03:15 +0000</pubDate>
+      <enclosure url="https://github.com/angryneer/first-boot/releases/download/ep-2026-12-17/2026-12-17_en.mp3" length="2911968" type="audio/mpeg"/>
+      <itunes:duration>08:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-16 | Daily Briefing</title>
       <description>Good morning, and welcome to First Boot. It's Wednesday, 16 December 2026. Here's your tech and cybersecurity briefing for today.  Today we start with an actively exploited SAP flaw that carries the highest possible severity score. Then we look at four American states suing some of the biggest AI companies, followed by a round of shorter stories covering a movie, a self-driving system in Europe,...</description>
       <guid isPermaLink="false">en-2026-12-16</guid>

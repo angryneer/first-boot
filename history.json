@@ -87,7 +87,15 @@
     "Tesla’nın Otonom Sürüş Sistemi Avrupa Birliği’nden Onay Aldı",
     "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
     "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-    "Allstate blames service disruptions on AI-driven cyberattacks"
+    "Allstate blames service disruptions on AI-driven cyberattacks",
+    "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+    "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+    "US Justice Department confirms cyberattack amid AI hacking wave",
+    "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+    "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+    "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+    "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+    "Avengers: Doomsday is the quintessential Marvel disappointment"
   ],
   "concepts": [
     "Side-channel attack",
@@ -100,6 +108,7 @@
     "Homomorphic encryption",
     "Supply chain attack",
     "Certificate pinning",
-    "Kerberoasting"
+    "Kerberoasting",
+    "Man-in-the-middle attack"
   ]
 }

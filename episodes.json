@@ -1,6 +1,15 @@
 {
   "tr": [
     {
+      "title": "2026-12-17 | Günün Özeti",
+      "guid": "tr-2026-12-17",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-17/2026-12-17_tr.mp3",
+      "pubDate": "Thu, 17 Dec 2026 09:03:15 +0000",
+      "size": 2992320,
+      "duration": "08:18",
+      "description": "Günaydın, First Boot'a hoş geldiniz. Bugün 17 Aralık 2026, Perşembe. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce son dönemin en dikkat çeken güvenlik olaylarına bakacağız. Ardından kısa bir teknoloji haberi ve bir film eleştirisi var. Bölümün sonunda da bugünün kavramı olarak man-in-the-middle, yani ortadaki adam saldırısını anlatacağım.  Gelelim ilk habere...."
+    },
+    {
       "title": "2026-12-16 | Günün Özeti",
       "guid": "tr-2026-12-16",
       "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-16/2026-12-16_tr.mp3",
@@ -101,6 +110,15 @@
     }
   ],
   "en": [
+    {
+      "title": "2026-12-17 | Daily Briefing",
+      "guid": "en-2026-12-17",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-17/2026-12-17_en.mp3",
+      "pubDate": "Thu, 17 Dec 2026 09:03:15 +0000",
+      "size": 2911968,
+      "duration": "08:05",
+      "description": "Good morning, and welcome to First Boot. It's Thursday, 17 December 2026. Here's your tech and cybersecurity briefing for today.  Today we're looking at a breach of a U.S. Justice Department emergency alert system, a maximum-severity Cisco firewall flaw that attackers are already using, and a critical Fortinet web application firewall bug that lets attackers plant administrator backdoors. We'll..."
+    },
     {
       "title": "2026-12-16 | Daily Briefing",
       "guid": "en-2026-12-16",

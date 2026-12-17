@@ -14,6 +14,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-17 | Günün Özeti</title>
+      <description>Günaydın, First Boot'a hoş geldiniz. Bugün 17 Aralık 2026, Perşembe. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce son dönemin en dikkat çeken güvenlik olaylarına bakacağız. Ardından kısa bir teknoloji haberi ve bir film eleştirisi var. Bölümün sonunda da bugünün kavramı olarak man-in-the-middle, yani ortadaki adam saldırısını anlatacağım.  Gelelim ilk habere....</description>
+      <guid isPermaLink="false">tr-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 09:03:15 +0000</pubDate>
+      <enclosure url="https://github.com/angryneer/first-boot/releases/download/ep-2026-12-17/2026-12-17_tr.mp3" length="2992320" type="audio/mpeg"/>
+      <itunes:duration>08:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-16 | Günün Özeti</title>
       <description>Günaydın, First Boot'a hoş geldiniz. Bugün 16 Aralık 2026, Çarşamba. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce güvenlik dünyasındaki birkaç önemli açığa ve saldırıya bakacağız, ardından yapay zekâ davalarından otomobil ve eğlence haberlerine uzanan teknoloji gündemini özetleyeceğiz. Bölümün sonunda da bu kez kavram olarak Kerberoasting'i, yani Windows...</description>
       <guid isPermaLink="false">tr-2026-12-16</guid>
