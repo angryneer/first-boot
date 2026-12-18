@@ -1,6 +1,15 @@
 {
   "tr": [
     {
+      "title": "2026-12-18 | Günün Özeti",
+      "guid": "tr-2026-12-18",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-18/2026-12-18_tr.mp3",
+      "pubDate": "Fri, 18 Dec 2026 08:59:40 +0000",
+      "size": 3207744,
+      "duration": "08:54",
+      "description": "Günaydın, First Boot'a hoş geldiniz. Bugün 18 Aralık 2026, Cuma. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce Google'ın Federal Ticaret Komisyonu ile yaptığı milyar dolarlık uzlaşmayı, ardından Avrupa Birliği'nin TikTok'a kestiği rekor cezayı ve password yöneticisi 1Password'e yapılan saldırıyı konuşacağız. Sonra kısaca Abbott'taki veri ihlaline ve..."
+    },
+    {
       "title": "2026-12-17 | Günün Özeti",
       "guid": "tr-2026-12-17",
       "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-17/2026-12-17_tr.mp3",
@@ -110,6 +119,15 @@
     }
   ],
   "en": [
+    {
+      "title": "2026-12-18 | Daily Briefing",
+      "guid": "en-2026-12-18",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-18/2026-12-18_en.mp3",
+      "pubDate": "Fri, 18 Dec 2026 08:59:40 +0000",
+      "size": 3018240,
+      "duration": "08:23",
+      "description": "Good morning, and welcome to First Boot. It's Friday, 18 December 2026. Here's your tech and cybersecurity briefing for today.  Today we're covering a record privacy settlement with Google, a record fine against TikTok in Europe, a password manager breach that began with a fake job interview, a large healthcare data breach at Abbott, and a critical flaw in ServiceNow's AI platform. We'll finish..."
+    },
     {
       "title": "2026-12-17 | Daily Briefing",
       "guid": "en-2026-12-17",

@@ -95,7 +95,15 @@
     "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
     "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
     "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-    "Avengers: Doomsday is the quintessential Marvel disappointment"
+    "Avengers: Doomsday is the quintessential Marvel disappointment",
+    "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+    "TikTok fined $2 bilion in Europe over addictive design",
+    "TikTok fined $2 billion—largest yet under strict EU tech law",
+    "Avrupa Birliği’nden TikTok’a Rekor Ceza: Sebebi Uygulamanın Bir Özelliği",
+    "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+    "1Password links November security breach to fake job interview",
+    "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+    "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution"
   ],
   "concepts": [
     "Side-channel attack",
@@ -109,6 +117,7 @@
     "Supply chain attack",
     "Certificate pinning",
     "Kerberoasting",
-    "Man-in-the-middle attack"
+    "Man-in-the-middle attack",
+    "DNS cache poisoning"
   ]
 }

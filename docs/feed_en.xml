@@ -14,6 +14,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-18 | Daily Briefing</title>
+      <description>Good morning, and welcome to First Boot. It's Friday, 18 December 2026. Here's your tech and cybersecurity briefing for today.  Today we're covering a record privacy settlement with Google, a record fine against TikTok in Europe, a password manager breach that began with a fake job interview, a large healthcare data breach at Abbott, and a critical flaw in ServiceNow's AI platform. We'll finish...</description>
+      <guid isPermaLink="false">en-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 08:59:40 +0000</pubDate>
+      <enclosure url="https://github.com/angryneer/first-boot/releases/download/ep-2026-12-18/2026-12-18_en.mp3" length="3018240" type="audio/mpeg"/>
+      <itunes:duration>08:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-17 | Daily Briefing</title>
       <description>Good morning, and welcome to First Boot. It's Thursday, 17 December 2026. Here's your tech and cybersecurity briefing for today.  Today we're looking at a breach of a U.S. Justice Department emergency alert system, a maximum-severity Cisco firewall flaw that attackers are already using, and a critical Fortinet web application firewall bug that lets attackers plant administrator backdoors. We'll...</description>
       <guid isPermaLink="false">en-2026-12-17</guid>
