@@ -1,6 +1,15 @@
 {
   "tr": [
     {
+      "title": "2026-12-19 | Günün Özeti",
+      "guid": "tr-2026-12-19",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-19/2026-12-19_tr.mp3",
+      "pubDate": "Sat, 19 Dec 2026 08:48:02 +0000",
+      "size": 2810736,
+      "duration": "07:48",
+      "description": "Günaydın, First Boot'a hoş geldiniz. Bugün 19 Aralık 2026, Cumartesi. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce sağlık sektörünü etkileyen iki büyük olayı ele alacağız; bir laboratuvar devinin veri ihlali ve bir sağlık yazılımı şirketinin uzun süren kesintisi. Ardından teknoloji dünyasından Zelda filmi, ChatGPT'ye gelen yeni özellik ve Amerika Birleşik..."
+    },
+    {
       "title": "2026-12-18 | Günün Özeti",
       "guid": "tr-2026-12-18",
       "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-18/2026-12-18_tr.mp3",
@@ -119,6 +128,15 @@
     }
   ],
   "en": [
+    {
+      "title": "2026-12-19 | Daily Briefing",
+      "guid": "en-2026-12-19",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-19/2026-12-19_en.mp3",
+      "pubDate": "Sat, 19 Dec 2026 08:48:02 +0000",
+      "size": 2550096,
+      "duration": "07:05",
+      "description": "Good morning, and welcome to First Boot. It's Saturday, 19 December 2026. Here's your tech and cybersecurity briefing for today.  Today we start with a large health data breach at a clinical laboratory company, then look at a Nintendo announcement and a major outage at healthcare software provider AdvancedMD. We'll also cover a state department shutdown, attacks on Polish energy firms, and a few..."
+    },
     {
       "title": "2026-12-18 | Daily Briefing",
       "guid": "en-2026-12-18",

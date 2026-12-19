@@ -103,7 +103,15 @@
     "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
     "1Password links November security breach to fake job interview",
     "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-    "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution"
+    "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+    "Quest Diagnostics breach exposes health data of 2.45 million patients",
+    "The first live-action Zelda movie footage is coming next week",
+    "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+    "OpenAI adds live video chat to ChatGPT",
+    "State Department takes systems offline amid cybersecurity investigation",
+    "New Barracuda ESG vulnerability exploited in zero-day attacks",
+    "Polish energy giants hit by cyberattacks disrupting gas station sales",
+    "Deloitte data breach exposed info of nearly 390,000 employees"
   ],
   "concepts": [
     "Side-channel attack",
@@ -118,6 +126,7 @@
     "Certificate pinning",
     "Kerberoasting",
     "Man-in-the-middle attack",
-    "DNS cache poisoning"
+    "DNS cache poisoning",
+    "Typosquatting"
   ]
 }

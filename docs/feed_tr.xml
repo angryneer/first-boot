@@ -14,6 +14,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-19 | Günün Özeti</title>
+      <description>Günaydın, First Boot'a hoş geldiniz. Bugün 19 Aralık 2026, Cumartesi. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce sağlık sektörünü etkileyen iki büyük olayı ele alacağız; bir laboratuvar devinin veri ihlali ve bir sağlık yazılımı şirketinin uzun süren kesintisi. Ardından teknoloji dünyasından Zelda filmi, ChatGPT'ye gelen yeni özellik ve Amerika Birleşik...</description>
+      <guid isPermaLink="false">tr-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 08:48:02 +0000</pubDate>
+      <enclosure url="https://github.com/angryneer/first-boot/releases/download/ep-2026-12-19/2026-12-19_tr.mp3" length="2810736" type="audio/mpeg"/>
+      <itunes:duration>07:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-18 | Günün Özeti</title>
       <description>Günaydın, First Boot'a hoş geldiniz. Bugün 18 Aralık 2026, Cuma. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce Google'ın Federal Ticaret Komisyonu ile yaptığı milyar dolarlık uzlaşmayı, ardından Avrupa Birliği'nin TikTok'a kestiği rekor cezayı ve password yöneticisi 1Password'e yapılan saldırıyı konuşacağız. Sonra kısaca Abbott'taki veri ihlaline ve...</description>
       <guid isPermaLink="false">tr-2026-12-18</guid>
