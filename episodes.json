@@ -1,6 +1,15 @@
 {
   "tr": [
     {
+      "title": "2026-12-20 | Günün Özeti",
+      "guid": "tr-2026-12-20",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-20/2026-12-20_tr.mp3",
+      "pubDate": "Sun, 20 Dec 2026 08:51:03 +0000",
+      "size": 2764656,
+      "duration": "07:40",
+      "description": "Günaydın, First Boot'a hoş geldiniz. Bugün 20 Aralık 2026, Pazar. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce oyun dünyasından büyük bir veri ihlali haberiyle başlayacağız. Ardından GitHub üzerinde yapay zekâ araçlarını hedef alan sahte düzeltmelerden, yapay zekânın yılını değerlendiren bir incelemeden ve birkaç teknoloji haberinden söz edeceğiz. Son olarak da..."
+    },
+    {
       "title": "2026-12-19 | Günün Özeti",
       "guid": "tr-2026-12-19",
       "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-19/2026-12-19_tr.mp3",
@@ -128,6 +137,15 @@
     }
   ],
   "en": [
+    {
+      "title": "2026-12-20 | Daily Briefing",
+      "guid": "en-2026-12-20",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-20/2026-12-20_en.mp3",
+      "pubDate": "Sun, 20 Dec 2026 08:51:03 +0000",
+      "size": 2474496,
+      "duration": "06:52",
+      "description": "Good morning, and welcome to First Boot. It's Sunday, 20 December 2026. Here's your tech and cybersecurity briefing for today.  Today we start with a large account breach at a gaming company, then look at a tricky new malware trick hidden in developer bug reports. We'll also cover a privilege escalation flaw in a backup plugin, and a few stories about AI, television testing, and New York City's..."
+    },
     {
       "title": "2026-12-19 | Daily Briefing",
       "guid": "en-2026-12-19",

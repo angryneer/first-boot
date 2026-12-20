@@ -1,0 +1,35 @@
+Good morning, and welcome to First Boot. It's Sunday, 20 December 2026. Here's your tech and cybersecurity briefing for today.
+
+Today we start with a large account breach at a gaming company, then look at a tricky new malware trick hidden in developer bug reports. We'll also cover a privilege escalation flaw in a backup plugin, and a few stories about AI, television testing, and New York City's surveillance pricing rules. We'll finish with a concept of the day on credential stuffing, a common attack that depends on people reusing passwords.
+
+Let's get started.
+
+Our first story is a security one. The Japanese gaming giant Konami has disclosed that hackers accessed systems storing account data on its online store, Konami Style. According to BleepingComputer, which first reported the story, that data goes back to 2003. Konami's disclosure puts the number of affected accounts at up to 2.24 million. If you have ever held an account with Konami Style, it's worth checking whether you received a notice from the company, and it's a good moment to change your password there and anywhere else you used the same one. The report gives us the scale and the age of the data, but not a full picture of how the intruders got in, so we'll keep an eye on follow-up coverage.
+
+Our second story is a tech piece from The Verge, and it's a thoughtful one. The writer argues that the biggest and most influential piece of culture this year is notable largely because people made it. That piece is Grand Theft Auto VI, which had the biggest launch of any video game ever in the United States. The Verge calls it a huge technical achievement, but also a game full of carefully crafted details. The argument is a direct response to the idea that AI could have produced something like it. The answer, according to the piece, is no. For anyone who builds things for a living, or who just enjoys games, it's a good reminder that craft and human judgment still show up on screen.
+
+Our third story is also a security one, and it's a clever bit of social engineering. BleepingComputer reports that threat actors are replying to GitHub bug reports with tailored fake fixes. These replies are written to look like genuine solutions, and they trick users into running a PowerShell command that installs malware. The comments have shown up on issues in OpenAI's Codex repository and Anthropic's Claude Code repository, along with dozens of other open source projects. The lesson here is about habit. When a bug report offers a quick fix that asks you to paste a command into your terminal, slow down. Check who posted it, read what the command actually does, and don't run anything you don't understand, especially on a machine with access to important work.
+
+Now, a few shorter stories.
+
+The Verge has published its end-of-year AI review, with senior AI reporter Hayden Field answering reader questions about AI and how the outlet covers it. The piece describes this year as the one when AI moved from chatbots to agents, when models became far more capable, and when public backlash grew along with them. It's a useful retrospective if you want a sense of where the conversation landed in 2026.
+
+SecurityWeek reports that Acronis has warned about two high-severity local privilege escalation flaws in its cPanel backup plugin. These flaws have been exploited in limited, targeted attacks. A local privilege escalation flaw lets someone who already has some access to a system gain higher-level control. If you run Acronis's cPanel backup plugin, check for and apply the vendor's fixes.
+
+The Verge also reports on a video from the product testing site Rtings. The video found something unusual in the firmware of TVs from several companies, including Samsung, Hisense, TCL, and LG. Those firmware files contained multiple references to Rtings' name alongside mentions of its measurement tests. Senior display tester Samuel Breton discusses the findings in the video. The headline suggests LG may have tried to cheat on TV benchmarks earlier this year. Treat that as a strong suspicion from the reporting rather than a settled conclusion, and watch for a response from the companies involved.
+
+TechCrunch reports that a veto by New York Governor Kathy Hochul looks like good news for a ban on surveillance pricing in New York City. TechCrunch also notes that New York City passed a separate ban on 12 December. Surveillance pricing generally refers to prices set for individuals based on data collected about them. I don't have the full details of the veto or the two laws, so I'd recommend reading the TechCrunch piece for specifics.
+
+Last, TechCrunch asks whether Anthropic is restricting AI research for safety reasons, or to kneecap its competitors. The company itself said, "We expect this approach to be unpopular." That's a candid line, and it leaves the question open. Both explanations are plausible, and the article is worth reading if you follow the AI industry closely.
+
+And now our concept of the day: credential stuffing.
+
+Imagine a company gets breached, and attackers steal a list of usernames and passwords. Now imagine the attackers take that list and automatically try each pair on dozens of other websites: banks, shopping sites, social media, streaming services. They aren't guessing passwords. They already have them. They're betting that you reused the same password somewhere else.
+
+That bet often pays off. Software makes it cheap to test millions of login pairs in a short time, and most people reuse passwords at least some of the time. Once an attacker gets in, they might drain a loyalty account, take over an email address, or access stored payment details.
+
+So what protects you? The most effective steps are simple. Use a unique password for every important account, so a leak from one site can't open another. A password manager makes that practical, because it creates and stores strong passwords for you. Turn on two-factor authentication wherever it's offered, so a stolen password alone isn't enough. And if you receive a notice that a service you use had a breach, change that password right away, and change it anywhere else you used it.
+
+Credential stuffing is less about clever hacking and more about exploiting shortcuts we all take. Closing those shortcuts is one of the most useful things you can do this week.
+
+That's it for today's First Boot. Thanks for listening, stay safe out there, and we'll see you tomorrow.

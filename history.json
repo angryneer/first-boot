@@ -111,7 +111,15 @@
     "State Department takes systems offline amid cybersecurity investigation",
     "New Barracuda ESG vulnerability exploited in zero-day attacks",
     "Polish energy giants hit by cyberattacks disrupting gas station sales",
-    "Deloitte data breach exposed info of nearly 390,000 employees"
+    "Deloitte data breach exposed info of nearly 390,000 employees",
+    "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+    "Of course AI can’t make GTA VI",
+    "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+    "The year AI got better, and the backlash got worse",
+    "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+    "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+    "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+    "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
   ],
   "concepts": [
     "Side-channel attack",
@@ -127,6 +135,7 @@
     "Kerberoasting",
     "Man-in-the-middle attack",
     "DNS cache poisoning",
-    "Typosquatting"
+    "Typosquatting",
+    "Credential stuffing"
   ]
 }
