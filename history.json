@@ -119,7 +119,15 @@
     "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
     "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
     "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-    "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
+    "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+    "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+    "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "US Senate passes new chip export controls",
+    "GTA 6 Online İçin Heyecanlandıran Sızıntı: 12 Yeni Görev",
+    "Critical Keycloak flaw reportedly exploited to hijack accounts",
+    "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm"
   ],
   "concepts": [
     "Side-channel attack",
@@ -136,6 +144,7 @@
     "Man-in-the-middle attack",
     "DNS cache poisoning",
     "Typosquatting",
-    "Credential stuffing"
+    "Credential stuffing",
+    "Format-string vulnerability"
   ]
 }

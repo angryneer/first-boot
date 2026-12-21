@@ -1,6 +1,15 @@
 {
   "tr": [
     {
+      "title": "2026-12-21 | Günün Özeti",
+      "guid": "tr-2026-12-21",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-21/2026-12-21_tr.mp3",
+      "pubDate": "Mon, 21 Dec 2026 09:54:22 +0000",
+      "size": 3595680,
+      "duration": "09:59",
+      "description": "Günaydın, First Boot'a hoş geldiniz. Bugün 21 Aralık 2026, Pazartesi. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde yapay zekâ ve matematik, Kuzey Kore bağlantılı bir kripto saldırısı uyarısı, yapay zekâ çiplerinin ihracat kontrolleri, OpenAI'ın deneysel bir modeliyle ilgili yaşanan bir olay, GTA 6 Online'a dair bir sızıntı ve üç ayrı güvenlik açığı haberi var...."
+    },
+    {
       "title": "2026-12-20 | Günün Özeti",
       "guid": "tr-2026-12-20",
       "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-20/2026-12-20_tr.mp3",
@@ -137,6 +146,15 @@
     }
   ],
   "en": [
+    {
+      "title": "2026-12-21 | Daily Briefing",
+      "guid": "en-2026-12-21",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-21/2026-12-21_en.mp3",
+      "pubDate": "Mon, 21 Dec 2026 09:54:22 +0000",
+      "size": 2558880,
+      "duration": "07:06",
+      "description": "Good morning, and welcome to First Boot. It's Monday, 21 December 2026. Here's your tech and cybersecurity briefing for today.  Today we start with OpenAI's claim that it has solved one of mathematics' famous open problems, then move to a North Korea-linked crypto theft campaign flagged by the FBI, and a Congressional push to tighten AI chip export rules. After that come shorter updates on..."
+    },
     {
       "title": "2026-12-20 | Daily Briefing",
       "guid": "en-2026-12-20",
