@@ -127,7 +127,15 @@
     "US Senate passes new chip export controls",
     "GTA 6 Online İçin Heyecanlandıran Sızıntı: 12 Yeni Görev",
     "Critical Keycloak flaw reportedly exploited to hijack accounts",
-    "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm"
+    "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+    "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+    "Coinbase discloses vendor data breach exposing KYC verification info",
+    "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+    "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+    "Nvidia scandal propels Congress to crack down on chip exports",
+    "Congress approves warrantless surveillance — but swears change is coming",
+    "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member"
   ],
   "concepts": [
     "Side-channel attack",
@@ -145,6 +153,7 @@
     "DNS cache poisoning",
     "Typosquatting",
     "Credential stuffing",
-    "Format-string vulnerability"
+    "Format-string vulnerability",
+    "Buffer overflow"
   ]
 }

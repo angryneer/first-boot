@@ -14,6 +14,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-22 | Daily Briefing</title>
+      <description>Good morning, and welcome to First Boot. It's Tuesday, 22 December 2026. Here's your tech and cybersecurity briefing for today.  Today we start with a cybercrime case in which the U.S. Department of Justice has named two alleged members of the ShinyHunters group. We then look at a data breach at Coinbase that started with one of its identity verification vendors, and an emergency iPhone update...</description>
+      <guid isPermaLink="false">en-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 09:42:25 +0000</pubDate>
+      <enclosure url="https://github.com/angryneer/first-boot/releases/download/ep-2026-12-22/2026-12-22_en.mp3" length="3096720" type="audio/mpeg"/>
+      <itunes:duration>08:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-21 | Daily Briefing</title>
       <description>Good morning, and welcome to First Boot. It's Monday, 21 December 2026. Here's your tech and cybersecurity briefing for today.  Today we start with OpenAI's claim that it has solved one of mathematics' famous open problems, then move to a North Korea-linked crypto theft campaign flagged by the FBI, and a Congressional push to tighten AI chip export rules. After that come shorter updates on...</description>
       <guid isPermaLink="false">en-2026-12-21</guid>

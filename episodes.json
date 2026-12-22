@@ -1,6 +1,15 @@
 {
   "tr": [
     {
+      "title": "2026-12-22 | Günün Özeti",
+      "guid": "tr-2026-12-22",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-22/2026-12-22_tr.mp3",
+      "pubDate": "Tue, 22 Dec 2026 09:42:25 +0000",
+      "size": 2787264,
+      "duration": "07:44",
+      "description": "Günaydın, First Boot'a hoş geldiniz. Bugün 22 Aralık 2026, Salı. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce siber suç dünyasından birkaç gelişmeye bakacağız. Ardından Apple'ın yamaladığı bir iPhone açığını, bir kripto borsası veri sızıntısını ve Kongre'nin çip ihracatıyla ilgili yasa paketini konuşacağız. Bölümün sonunda da günün kavramı olarak buffer..."
+    },
+    {
       "title": "2026-12-21 | Günün Özeti",
       "guid": "tr-2026-12-21",
       "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-21/2026-12-21_tr.mp3",
@@ -146,6 +155,15 @@
     }
   ],
   "en": [
+    {
+      "title": "2026-12-22 | Daily Briefing",
+      "guid": "en-2026-12-22",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-22/2026-12-22_en.mp3",
+      "pubDate": "Tue, 22 Dec 2026 09:42:25 +0000",
+      "size": 3096720,
+      "duration": "08:36",
+      "description": "Good morning, and welcome to First Boot. It's Tuesday, 22 December 2026. Here's your tech and cybersecurity briefing for today.  Today we start with a cybercrime case in which the U.S. Department of Justice has named two alleged members of the ShinyHunters group. We then look at a data breach at Coinbase that started with one of its identity verification vendors, and an emergency iPhone update..."
+    },
     {
       "title": "2026-12-21 | Daily Briefing",
       "guid": "en-2026-12-21",
