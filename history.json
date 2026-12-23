@@ -135,7 +135,15 @@
     "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
     "Nvidia scandal propels Congress to crack down on chip exports",
     "Congress approves warrantless surveillance — but swears change is coming",
-    "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member"
+    "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+    "Hyrule comes to life in the first Legend of Zelda movie trailer",
+    "FTC sues Roblox for allegedly misleading parents about child safety",
+    "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+    "USPS confirms cyberattack after 'The Cabal' claims data theft",
+    "Hackers Accessed Data of 26.5 Million Yazio Users",
+    "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+    "SpaceX recovered Starship and its booster together for the first time",
+    "SpaceX’ten Büyük Başarı: 72,3 Metrelik Dev Roket Güçlendiricisi Havada Yakalandı!"
   ],
   "concepts": [
     "Side-channel attack",
@@ -154,6 +162,7 @@
     "Typosquatting",
     "Credential stuffing",
     "Format-string vulnerability",
-    "Buffer overflow"
+    "Buffer overflow",
+    "Use-after-free"
   ]
 }

@@ -1,6 +1,15 @@
 {
   "tr": [
     {
+      "title": "2026-12-23 | Günün Özeti",
+      "guid": "tr-2026-12-23",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-23/2026-12-23_tr.mp3",
+      "pubDate": "Wed, 23 Dec 2026 09:20:20 +0000",
+      "size": 3515328,
+      "duration": "09:45",
+      "description": "Günaydın, First Boot'a hoş geldiniz. Bugün 23 Aralık 2026, Çarşamba. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce oyun ve eğlence dünyasından çıkan büyük bir haberi, ardından çocuk güvenliğiyle ilgili bir davayı ve yapay zekâ modellerinin siber güvenlik alanındaki yeni yetenekleriyle ilgili gelişmeleri konuşacağız. Sonra kısaca veri ihlalleri, bir uzay..."
+    },
+    {
       "title": "2026-12-22 | Günün Özeti",
       "guid": "tr-2026-12-22",
       "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-22/2026-12-22_tr.mp3",
@@ -155,6 +164,15 @@
     }
   ],
   "en": [
+    {
+      "title": "2026-12-23 | Daily Briefing",
+      "guid": "en-2026-12-23",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-23/2026-12-23_en.mp3",
+      "pubDate": "Wed, 23 Dec 2026 09:20:20 +0000",
+      "size": 2864304,
+      "duration": "07:57",
+      "description": "Good morning, and welcome to First Boot. It's Wednesday, 23 December 2026. Here's your tech and cybersecurity briefing for today.  Today we're covering a new trailer for the live-action Legend of Zelda movie, a US lawsuit against Roblox over child safety claims, and a run of new AI models with stronger cyber capabilities. We'll also look at a claimed breach at the US Postal Service, a data leak..."
+    },
     {
       "title": "2026-12-22 | Daily Briefing",
       "guid": "en-2026-12-22",

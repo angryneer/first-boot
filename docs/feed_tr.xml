@@ -14,6 +14,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-23 | Günün Özeti</title>
+      <description>Günaydın, First Boot'a hoş geldiniz. Bugün 23 Aralık 2026, Çarşamba. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce oyun ve eğlence dünyasından çıkan büyük bir haberi, ardından çocuk güvenliğiyle ilgili bir davayı ve yapay zekâ modellerinin siber güvenlik alanındaki yeni yetenekleriyle ilgili gelişmeleri konuşacağız. Sonra kısaca veri ihlalleri, bir uzay...</description>
+      <guid isPermaLink="false">tr-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 09:20:20 +0000</pubDate>
+      <enclosure url="https://github.com/angryneer/first-boot/releases/download/ep-2026-12-23/2026-12-23_tr.mp3" length="3515328" type="audio/mpeg"/>
+      <itunes:duration>09:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-22 | Günün Özeti</title>
       <description>Günaydın, First Boot'a hoş geldiniz. Bugün 22 Aralık 2026, Salı. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce siber suç dünyasından birkaç gelişmeye bakacağız. Ardından Apple'ın yamaladığı bir iPhone açığını, bir kripto borsası veri sızıntısını ve Kongre'nin çip ihracatıyla ilgili yasa paketini konuşacağız. Bölümün sonunda da günün kavramı olarak buffer...</description>
       <guid isPermaLink="false">tr-2026-12-22</guid>
