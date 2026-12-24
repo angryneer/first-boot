@@ -143,7 +143,15 @@
     "Hackers Accessed Data of 26.5 Million Yazio Users",
     "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
     "SpaceX recovered Starship and its booster together for the first time",
-    "SpaceX’ten Büyük Başarı: 72,3 Metrelik Dev Roket Güçlendiricisi Havada Yakalandı!"
+    "SpaceX’ten Büyük Başarı: 72,3 Metrelik Dev Roket Güçlendiricisi Havada Yakalandı!",
+    "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+    "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+    "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+    "In Memoriam: Clint Eastwood",
+    "Starship’s triumph in Texas this week is a victory for NASA, too",
+    "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+    "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+    "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk"
   ],
   "concepts": [
     "Side-channel attack",
@@ -163,6 +171,7 @@
     "Credential stuffing",
     "Format-string vulnerability",
     "Buffer overflow",
-    "Use-after-free"
+    "Use-after-free",
+    "Cross-site scripting"
   ]
 }

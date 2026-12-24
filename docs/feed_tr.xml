@@ -14,6 +14,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-24 | Günün Özeti</title>
+      <description>Günaydın, First Boot'a hoş geldiniz. Bugün 24 Aralık 2026, Perşembe. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce Tesla'nın sürücüsüz Cybercab aracının özel bir alıcıya teslimini ve ardından Windows'taki yamasız bir SMB güvenlik açığını konuşacağız. Sonra SpaceX'in Ukrayna'da Starlink hizmetini bilerek yavaşlattığını açıklamasına bakacağız. Ardından kısa...</description>
+      <guid isPermaLink="false">tr-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 09:38:07 +0000</pubDate>
+      <enclosure url="https://github.com/angryneer/first-boot/releases/download/ep-2026-12-24/2026-12-24_tr.mp3" length="2917008" type="audio/mpeg"/>
+      <itunes:duration>08:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-23 | Günün Özeti</title>
       <description>Günaydın, First Boot'a hoş geldiniz. Bugün 23 Aralık 2026, Çarşamba. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce oyun ve eğlence dünyasından çıkan büyük bir haberi, ardından çocuk güvenliğiyle ilgili bir davayı ve yapay zekâ modellerinin siber güvenlik alanındaki yeni yetenekleriyle ilgili gelişmeleri konuşacağız. Sonra kısaca veri ihlalleri, bir uzay...</description>
       <guid isPermaLink="false">tr-2026-12-23</guid>
