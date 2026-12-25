@@ -1,0 +1,39 @@
+Good morning, and welcome to First Boot. It's Friday, 25 December 2026. Here's your tech and cybersecurity briefing for today.
+
+Today we start with a backdoor found in a Linux scheduling tool, then look at an iPhone flaw that involves AirDrop, a new look at upcoming iPhone designs, and a card-skimming operation that reaches far beyond one website. We'll also cover a data breach at KFC Japan, a settlement with Roblox, active attacks on print servers, and a large health data breach in Singapore. After the news, we'll explain a security concept called the timing attack.
+
+Let's get into the stories.
+
+Our first story comes from The Hacker News, which reports that cybersecurity researchers have disclosed a backdoor inserted into Debian's anacron tool. Anacron is a Linux utility that runs scheduled jobs based on time, which makes it useful on computers that aren't always switched on. According to the report, the backdoor can run a small, preselected piece of code with root privileges, meaning the highest level of control over the system. The headline also points to the fact that the affected package ships with Ubuntu and Debian, so this isn't a niche problem.
+
+The modification itself dates back to December 2025 and affects versions 2.3-46 through 2.3-53. The finding was reported by Charlie Schaezlein, a security researcher at Google, on the oss-security mailing list, which is a public forum where people discuss security issues in open-source software. If you run Debian or Ubuntu systems, this is a good moment to check which version of anacron is installed and to make sure your packages come from trusted sources and are up to date. I won't speculate beyond what has been published, but a backdoor with root access is the kind of thing administrators should check for right away.
+
+Our second story is also from The Hacker News, and it involves Apple's AirDrop feature. Security firm Calif reported a certificate flaw in iOS that could let a nearby attacker pretend to be the owner of an iPhone. The attacker could then push a file that opens on the victim's phone without any tap from the user. The report notes that this works even on phones that are set to accept AirDrop transfers only from contacts, which is the setting many people rely on for protection.
+
+Apple fixed the flaw, which is tracked as CVE-2026-114015, on Monday in iOS 27.3.1. Here's the part that stands out. The advisory that came with the update described only a risk of traffic interception. It did not describe the file-opening behaviour that Calif reported. For anyone who uses AirDrop, the practical advice is simple: install iOS 27.3.1 or later. Also, if you don't need AirDrop, you can turn it off or limit it when you're in a public place. Keeping your phone updated is the most direct protection here.
+
+Our third story comes from Webtekno, a Turkish technology site. It reports that leaked dummy models made by Sonny Dickson show the expected iPhone 18, iPhone 18e and iPhone Air 2 side by side. These are physical mock-ups rather than working devices, but they give us a sense of the design direction. According to the report, the models are expected to arrive in early 2027. As always with leaks, treat these as early signals and wait for official announcements from Apple before drawing firm conclusions.
+
+Next, The Hacker News reports on a card-skimming operation that is much larger than it first appeared. Last month, a card stealer was found on dozens of American newspaper checkout pages. Guardio Labs, which shared its findings with The Hacker News before publication, has now linked that case to a single deployment within a much broader campaign. That campaign spans more than 300 payment pages across eight countries. The headline says these pages include portals for tax and social security payments, and the report mentions parking fines and utility bills among the services involved. If you've recently paid a fine or bill online, it's worth checking your card statements and watching for unfamiliar charges.
+
+Fifth, BleepingComputer reports that KFC Japan has disclosed a data breach. Hackers got into a third-party cloud-based data analytics service that KFC Japan uses, and personal information belonging to users of the KFC app was exposed. The headline puts the number of affected customers at up to 17.45 million. If you use that app, be alert for phishing messages that reference your KFC account, and consider changing your password if you reuse it elsewhere.
+
+Sixth, TechCrunch reports that Roblox has agreed to pay 75 million dollars to settle a lawsuit brought by the state of Texas over child safety. Under the settlement, Roblox must make changes to protect children from sexual predators, inappropriate content and other online harms. For parents of young players, this is a reminder that settlements often come with promised platform changes, and it's worth checking the safety settings on any game your children use.
+
+Seventh, The Hacker News reports that PaperCut has warned customers that attackers are actively exploiting several zero-day vulnerabilities in internet-facing instances of its NG and MF print management software. A zero-day is a flaw that is exploited before a fix exists. PaperCut describes the attacks as AI-generated, multi-step operations. The company says it received confidential briefings from security intelligence groups and from Anthropic's security research lab. If your organisation runs these print servers and exposes them to the internet, review your exposure now and follow PaperCut's guidance.
+
+Eighth, BleepingComputer reports that Singapore's NHG Health has disclosed a data breach affecting about 1.1 million people. The country's health minister has indicated that the threat actors may have used AI tools in the attack. That is a claim from the minister, and it's one to watch as more details come out.
+
+That's the news. Now for our concept of the day.
+
+Today's concept is the timing attack. It's a way of learning secret information without ever seeing it directly, simply by measuring how long a system takes to respond.
+
+Imagine you're trying to guess a password, and the system checks your guess one character at a time. As soon as it finds a wrong character, it stops and says no. If the first character is wrong, the answer comes back quickly. If the first character is right and the second is wrong, the answer takes a tiny bit longer. An attacker who measures those tiny differences, over many attempts, can work out the password one character at a time, even though the system never revealed it.
+
+Think of it like a locksmith who can't see inside a lock but notices that a pin feels slightly different when it's in the right position. The information leaks through timing, not through the password itself.
+
+Why does this matter? Because timing differences can reveal things about what a system is doing internally. They can show whether a password was partly correct, whether a user account exists, or what data a system has cached. Real systems can leak these differences in many ways, including network delays and processing time, and attackers can sometimes measure them remotely.
+
+The defence is called constant-time comparison. Instead of stopping at the first mismatch, the system checks the whole input and takes the same amount of time whether the guess is nearly right or completely wrong. Good developers also avoid returning different error messages for different failures, because even that can give attackers useful clues. The lesson for everyday users is that secrets can leak through side channels, and the people who build security software have to think about more than just the obvious locked door.
+
+That's the concept of the day. Thanks for listening to First Boot. Stay updated, check your devices, and have a safe holiday. We'll be back with the next briefing soon.

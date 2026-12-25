@@ -1,6 +1,15 @@
 {
   "tr": [
     {
+      "title": "2026-12-25 | Günün Özeti",
+      "guid": "tr-2026-12-25",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-25/2026-12-25_tr.mp3",
+      "pubDate": "Fri, 25 Dec 2026 09:41:50 +0000",
+      "size": 2673360,
+      "duration": "07:25",
+      "description": "Günaydın, First Boot'a hoş geldiniz. Bugün 25 Aralık 2026, Cuma. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde, siber güvenlikte son günlerde öne çıkan birkaç olayı ele alacağız. Linux dağıtımlarında bulunan bir arka kapıdan başlayıp iPhone'lardaki AirDrop açığına geçeceğiz. Ardından yeni iPhone modellerinin ilk tasarım sızıntılarına bakacak, kısa haberlerle diğer..."
+    },
+    {
       "title": "2026-12-24 | Günün Özeti",
       "guid": "tr-2026-12-24",
       "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-24/2026-12-24_tr.mp3",
@@ -173,6 +182,15 @@
     }
   ],
   "en": [
+    {
+      "title": "2026-12-25 | Daily Briefing",
+      "guid": "en-2026-12-25",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-25/2026-12-25_en.mp3",
+      "pubDate": "Fri, 25 Dec 2026 09:41:50 +0000",
+      "size": 3006720,
+      "duration": "08:21",
+      "description": "Good morning, and welcome to First Boot. It's Friday, 25 December 2026. Here's your tech and cybersecurity briefing for today.  Today we start with a backdoor found in a Linux scheduling tool, then look at an iPhone flaw that involves AirDrop, a new look at upcoming iPhone designs, and a card-skimming operation that reaches far beyond one website. We'll also cover a data breach at KFC Japan, a..."
+    },
     {
       "title": "2026-12-24 | Daily Briefing",
       "guid": "en-2026-12-24",

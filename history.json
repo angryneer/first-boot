@@ -151,7 +151,15 @@
     "Starship’s triumph in Texas this week is a victory for NASA, too",
     "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
     "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-    "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk"
+    "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+    "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "Karşınızda iPhone 18 Serisi: Tasarımları Belli Oldu",
+    "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+    "KFC Japan warns of data breach affecting up to 17.45 million customers",
+    "Roblox to pay $75M to settle Texas child safety lawsuit",
+    "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "Singapore healthcare data breach impacts 1.1 million people"
   ],
   "concepts": [
     "Side-channel attack",
@@ -172,6 +180,7 @@
     "Format-string vulnerability",
     "Buffer overflow",
     "Use-after-free",
-    "Cross-site scripting"
+    "Cross-site scripting",
+    "Timing attack"
   ]
 }
