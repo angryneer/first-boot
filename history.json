@@ -159,7 +159,15 @@
     "KFC Japan warns of data breach affecting up to 17.45 million customers",
     "Roblox to pay $75M to settle Texas child safety lawsuit",
     "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-    "Singapore healthcare data breach impacts 1.1 million people"
+    "Singapore healthcare data breach impacts 1.1 million people",
+    "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+    "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+    "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+    "iPhone 20 Pro Neredeyse Çerçevesiz Olacak: İşte Yeni Tasarımı",
+    "15 Dakikada Şarj Olup 800 Bin Km Menzil Sunan BYD T5 Tanıtıldı",
+    "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+    "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+    "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version"
   ],
   "concepts": [
     "Side-channel attack",
@@ -181,6 +189,7 @@
     "Buffer overflow",
     "Use-after-free",
     "Cross-site scripting",
-    "Timing attack"
+    "Timing attack",
+    "Clickjacking"
   ]
 }

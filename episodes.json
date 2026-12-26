@@ -1,6 +1,15 @@
 {
   "tr": [
     {
+      "title": "2026-12-26 | Günün Özeti",
+      "guid": "tr-2026-12-26",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-26/2026-12-26_tr.mp3",
+      "pubDate": "Sat, 26 Dec 2026 09:13:44 +0000",
+      "size": 2787120,
+      "duration": "07:44",
+      "description": "Günaydın, First Boot'a hoş geldiniz. Bugün 26 Aralık 2026, Cumartesi. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce güvenlik dünyasındaki gelişmelere bakacağız. Avustralyalı moda perakendecisi Supré'deki ödeme sayfası saldırısı, uluslararası polisin siber dolandırıcılık operasyonu ve Coinbase'in kendi parasını kaybettiği bir hata öne çıkacak. Ardından teknoloji..."
+    },
+    {
       "title": "2026-12-25 | Günün Özeti",
       "guid": "tr-2026-12-25",
       "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-25/2026-12-25_tr.mp3",
@@ -182,6 +191,15 @@
     }
   ],
   "en": [
+    {
+      "title": "2026-12-26 | Daily Briefing",
+      "guid": "en-2026-12-26",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-26/2026-12-26_en.mp3",
+      "pubDate": "Sat, 26 Dec 2026 09:13:44 +0000",
+      "size": 2844432,
+      "duration": "07:54",
+      "description": "Good morning, and welcome to First Boot. It's Saturday, 26 December 2026. Here's your tech and cybersecurity briefing for today.  Today we cover a card skimming attack on an Australian clothing retailer, a large international crackdown on cyber-enabled fraud, a bug that let attackers drain money from a major crypto exchange, a leak of the next iPhone Pro design, a new electric commercial van from..."
+    },
     {
       "title": "2026-12-25 | Daily Briefing",
       "guid": "en-2026-12-25",

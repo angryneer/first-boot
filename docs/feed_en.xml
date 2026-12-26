@@ -14,6 +14,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-26 | Daily Briefing</title>
+      <description>Good morning, and welcome to First Boot. It's Saturday, 26 December 2026. Here's your tech and cybersecurity briefing for today.  Today we cover a card skimming attack on an Australian clothing retailer, a large international crackdown on cyber-enabled fraud, a bug that let attackers drain money from a major crypto exchange, a leak of the next iPhone Pro design, a new electric commercial van from...</description>
+      <guid isPermaLink="false">en-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 09:13:44 +0000</pubDate>
+      <enclosure url="https://github.com/angryneer/first-boot/releases/download/ep-2026-12-26/2026-12-26_en.mp3" length="2844432" type="audio/mpeg"/>
+      <itunes:duration>07:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-25 | Daily Briefing</title>
       <description>Good morning, and welcome to First Boot. It's Friday, 25 December 2026. Here's your tech and cybersecurity briefing for today.  Today we start with a backdoor found in a Linux scheduling tool, then look at an iPhone flaw that involves AirDrop, a new look at upcoming iPhone designs, and a card-skimming operation that reaches far beyond one website. We'll also cover a data breach at KFC Japan, a...</description>
       <guid isPermaLink="false">en-2026-12-25</guid>

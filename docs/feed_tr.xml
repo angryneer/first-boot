@@ -14,6 +14,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-26 | Günün Özeti</title>
+      <description>Günaydın, First Boot'a hoş geldiniz. Bugün 26 Aralık 2026, Cumartesi. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce güvenlik dünyasındaki gelişmelere bakacağız. Avustralyalı moda perakendecisi Supré'deki ödeme sayfası saldırısı, uluslararası polisin siber dolandırıcılık operasyonu ve Coinbase'in kendi parasını kaybettiği bir hata öne çıkacak. Ardından teknoloji...</description>
+      <guid isPermaLink="false">tr-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 09:13:44 +0000</pubDate>
+      <enclosure url="https://github.com/angryneer/first-boot/releases/download/ep-2026-12-26/2026-12-26_tr.mp3" length="2787120" type="audio/mpeg"/>
+      <itunes:duration>07:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-25 | Günün Özeti</title>
       <description>Günaydın, First Boot'a hoş geldiniz. Bugün 25 Aralık 2026, Cuma. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde, siber güvenlikte son günlerde öne çıkan birkaç olayı ele alacağız. Linux dağıtımlarında bulunan bir arka kapıdan başlayıp iPhone'lardaki AirDrop açığına geçeceğiz. Ardından yeni iPhone modellerinin ilk tasarım sızıntılarına bakacak, kısa haberlerle diğer...</description>
       <guid isPermaLink="false">tr-2026-12-25</guid>
