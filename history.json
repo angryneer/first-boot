@@ -167,7 +167,12 @@
     "15 Dakikada Şarj Olup 800 Bin Km Menzil Sunan BYD T5 Tanıtıldı",
     "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
     "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-    "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version"
+    "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+    "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+    "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+    "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "Europe finally builds world-class EVs — but will Americans pay the price?",
+    "Study finds AI chatbots abandon safe medical advice when users push back"
   ],
   "concepts": [
     "Side-channel attack",
@@ -190,6 +195,7 @@
     "Use-after-free",
     "Cross-site scripting",
     "Timing attack",
-    "Clickjacking"
+    "Clickjacking",
+    "Race condition"
   ]
 }
