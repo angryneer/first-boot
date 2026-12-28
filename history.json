@@ -172,7 +172,15 @@
     "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
     "North Korean crypto hacks are reportedly powered by AI and social engineering",
     "Europe finally builds world-class EVs — but will Americans pay the price?",
-    "Study finds AI chatbots abandon safe medical advice when users push back"
+    "Study finds AI chatbots abandon safe medical advice when users push back",
+    "Vodafone data breach exposes banking details of some UK customers",
+    "Blackboard Breach Triggers Global Learning Platform Outage",
+    "iPhone 18, 18e ve Air 2 ne zaman çıkacak? Lansman tarihi sızdırıldı",
+    "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+    "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+    "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+    "Vodafone says cyberattack affected ‘limited information about some customers’"
   ],
   "concepts": [
     "Side-channel attack",
@@ -196,6 +204,7 @@
     "Cross-site scripting",
     "Timing attack",
     "Clickjacking",
-    "Race condition"
+    "Race condition",
+    "Server-Side Request Forgery"
   ]
 }

@@ -1,6 +1,15 @@
 {
   "tr": [
     {
+      "title": "2026-12-28 | Günün Özeti",
+      "guid": "tr-2026-12-28",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-28/2026-12-28_tr.mp3",
+      "pubDate": "Mon, 28 Dec 2026 10:33:05 +0000",
+      "size": 2993328,
+      "duration": "08:18",
+      "description": "Günaydın, First Boot'a hoş geldiniz. Bugün 28 Aralık 2026, Pazartesi. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce birkaç büyük veri ihlali ve kesinti haberine bakacağız. Ardından bir iPhone lansmanı iddiasını, bir Hollanda mahkemesinin kararını, çip ihracatıyla ilgili siyasi bir uyarıyı ve kritik bir Apache açığını ele alacağız. Son olarak da günün kavramı..."
+    },
+    {
       "title": "2026-12-27 | Günün Özeti",
       "guid": "tr-2026-12-27",
       "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-27/2026-12-27_tr.mp3",
@@ -200,6 +209,15 @@
     }
   ],
   "en": [
+    {
+      "title": "2026-12-28 | Daily Briefing",
+      "guid": "en-2026-12-28",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-28/2026-12-28_en.mp3",
+      "pubDate": "Mon, 28 Dec 2026 10:33:05 +0000",
+      "size": 2878128,
+      "duration": "07:59",
+      "description": "Good morning, and welcome to First Boot. It's Monday, 28 December 2026. Here's your tech and cybersecurity briefing for today.  Today we're looking at a data breach at Vodafone that reaches into customers' banking details, a global outage at the learning platform Blackboard, a leak about Apple's next iPhone launch, a Dutch court ruling that stops sales of Meta's camera glasses, a warning about..."
+    },
     {
       "title": "2026-12-27 | Daily Briefing",
       "guid": "en-2026-12-27",
