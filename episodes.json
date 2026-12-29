@@ -1,6 +1,15 @@
 {
   "tr": [
     {
+      "title": "2026-12-29 | Günün Özeti",
+      "guid": "tr-2026-12-29",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-29/2026-12-29_tr.mp3",
+      "pubDate": "Tue, 29 Dec 2026 10:12:08 +0000",
+      "size": 2531376,
+      "duration": "07:01",
+      "description": "Günaydın, First Boot'a hoş geldiniz. Bugün 29 Aralık 2026, Salı. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce güvenlik ihlalleriyle ilgili gelişmelere bakacağız. Ardından Apple'ın yeni bir iPhone planına ve GTA 6 ile ilgili ilginç bir keşfe değineceğiz. Bölümün sonunda da bu haberlerin ortak noktası olan bir saldırı türünü, SQL injection'ı, herkesin..."
+    },
+    {
       "title": "2026-12-28 | Günün Özeti",
       "guid": "tr-2026-12-28",
       "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-28/2026-12-28_tr.mp3",
@@ -209,6 +218,15 @@
     }
   ],
   "en": [
+    {
+      "title": "2026-12-29 | Daily Briefing",
+      "guid": "en-2026-12-29",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-29/2026-12-29_en.mp3",
+      "pubDate": "Tue, 29 Dec 2026 10:12:08 +0000",
+      "size": 2771424,
+      "duration": "07:41",
+      "description": "Good morning, and welcome to First Boot. It's Tuesday, 29 December 2026. Here's your tech and cybersecurity briefing for today.  Today we start with a run of security stories, including a global learning platform outage, a data exposure at Japan's Digital Agency, and a cloud breach at Citrix that is asking customers to change their passwords and keys. We'll also touch on a leaked iPhone design, a..."
+    },
     {
       "title": "2026-12-28 | Daily Briefing",
       "guid": "en-2026-12-28",

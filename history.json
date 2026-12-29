@@ -180,7 +180,15 @@
     "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
     "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
     "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-    "Vodafone says cyberattack affected ‘limited information about some customers’"
+    "Vodafone says cyberattack affected ‘limited information about some customers’",
+    "Blackboard confirms security breach behind global LMS outage",
+    "Japan suspends some online services after My Number Portal breach",
+    "Apple, 20. Yıla Özel iPhone’da Ezber Bozan Bir Tasarım Deneyecek",
+    "GTA 6'nın İlk Sürümlerinde Ev Alıp Kiralayabiliyormuşuz: ‘Gizemli Mekânlar’ Keşfedildi",
+    "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+    "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+    "CISA confirms SonicWall auth bypass now exploited in attacks",
+    "Citrix discloses breach, urges customers to rotate credentials"
   ],
   "concepts": [
     "Side-channel attack",
@@ -205,6 +213,7 @@
     "Timing attack",
     "Clickjacking",
     "Race condition",
-    "Server-Side Request Forgery"
+    "Server-Side Request Forgery",
+    "SQL injection"
   ]
 }
