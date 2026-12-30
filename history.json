@@ -188,7 +188,15 @@
     "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
     "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
     "CISA confirms SonicWall auth bypass now exploited in attacks",
-    "Citrix discloses breach, urges customers to rotate credentials"
+    "Citrix discloses breach, urges customers to rotate credentials",
+    "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+    "Trump’s strikes on Cuba put key energy shipping routes at risk",
+    "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+    "Hidden Claude Code data collector used on less than 10% of users",
+    "Oscar Health Data Breaches Impact 8.1 Million People",
+    "Google’ın En Gelişmiş Yapay Zekâ Modellerinden İkisine Ait Kodlar Çalındı"
   ],
   "concepts": [
     "Side-channel attack",
@@ -214,6 +222,7 @@
     "Clickjacking",
     "Race condition",
     "Server-Side Request Forgery",
-    "SQL injection"
+    "SQL injection",
+    "Pass-the-hash"
   ]
 }
