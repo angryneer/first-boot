@@ -196,7 +196,15 @@
     "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
     "Hidden Claude Code data collector used on less than 10% of users",
     "Oscar Health Data Breaches Impact 8.1 Million People",
-    "Google’ın En Gelişmiş Yapay Zekâ Modellerinden İkisine Ait Kodlar Çalındı"
+    "Google’ın En Gelişmiş Yapay Zekâ Modellerinden İkisine Ait Kodlar Çalındı",
+    "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+    "26-year-old Linux glibc flaw gives hackers root on most distros",
+    "Trump signs ban on prediction market gambling involving war and death",
+    "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+    "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+    "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+    "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+    "Google’s Gemini AI code breach is being investigated by the FBI"
   ],
   "concepts": [
     "Side-channel attack",
@@ -223,6 +231,7 @@
     "Race condition",
     "Server-Side Request Forgery",
     "SQL injection",
-    "Pass-the-hash"
+    "Pass-the-hash",
+    "Lateral movement"
   ]
 }
