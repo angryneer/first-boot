@@ -14,6 +14,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2027-01-01 | Daily Briefing</title>
+      <description>Good morning, and welcome to First Boot. It's Friday, 1 January 2027. Here's your tech and cybersecurity briefing for today.  Today we start with Virginia's decision to declare a state of emergency over escalating cyberattacks, then look at a failed attack on Anthropic that came around the same time as a breach at Google. After that we cover the California storms that forced officials to postpone...</description>
+      <guid isPermaLink="false">en-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 10:26:33 +0000</pubDate>
+      <enclosure url="https://github.com/angryneer/first-boot/releases/download/ep-2027-01-01/2027-01-01_en.mp3" length="2739168" type="audio/mpeg"/>
+      <itunes:duration>07:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-31 | Daily Briefing</title>
       <description>Good morning, and welcome to First Boot. It's Thursday, 31 December 2026. Here's your tech and cybersecurity briefing for today.  Today we'll cover a cyberattack on an AI company that was stopped before it did damage, a 26-year-old flaw in a core piece of Linux, a new US ban on certain prediction market bets, a settlement that will limit how long teens can use Snapchat, and a government warning...</description>
       <guid isPermaLink="false">en-2026-12-31</guid>

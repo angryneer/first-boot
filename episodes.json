@@ -1,6 +1,15 @@
 {
   "tr": [
     {
+      "title": "2027-01-01 | Günün Özeti",
+      "guid": "tr-2027-01-01",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2027-01-01/2027-01-01_tr.mp3",
+      "pubDate": "Fri, 01 Jan 2027 10:26:33 +0000",
+      "size": 2438784,
+      "duration": "06:46",
+      "description": "Günaydın, First Boot'a hoş geldiniz. Bugün 1 Ocak 2027, Cuma. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce yapay zekâ destekli saldırıların yol açtığı olağanüstü hal ilanından başlayıp, Anthropic'in karşılaştığı başarısız saldırılara ve Google'ın Gemini modellerine ait kodun çalındığı ihlale bakacağız. Ardından Kaliforniya'daki fırtınaların Rose Parade'i nasıl..."
+    },
+    {
       "title": "2026-12-31 | Günün Özeti",
       "guid": "tr-2026-12-31",
       "url": "https://github.com/angryneer/first-boot/releases/download/ep-2026-12-31/2026-12-31_tr.mp3",
@@ -236,6 +245,15 @@
     }
   ],
   "en": [
+    {
+      "title": "2027-01-01 | Daily Briefing",
+      "guid": "en-2027-01-01",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2027-01-01/2027-01-01_en.mp3",
+      "pubDate": "Fri, 01 Jan 2027 10:26:33 +0000",
+      "size": 2739168,
+      "duration": "07:36",
+      "description": "Good morning, and welcome to First Boot. It's Friday, 1 January 2027. Here's your tech and cybersecurity briefing for today.  Today we start with Virginia's decision to declare a state of emergency over escalating cyberattacks, then look at a failed attack on Anthropic that came around the same time as a breach at Google. After that we cover the California storms that forced officials to postpone..."
+    },
     {
       "title": "2026-12-31 | Daily Briefing",
       "guid": "en-2026-12-31",

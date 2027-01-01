@@ -204,7 +204,15 @@
     "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
     "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
     "US Government Names Crypto Algorithms at Risk From AI Discoveries",
-    "Google’s Gemini AI code breach is being investigated by the FBI"
+    "Google’s Gemini AI code breach is being investigated by the FBI",
+    "Virginia declares state of emergency over escalating AI cyberattacks",
+    "Anthropic confirms failed cyberattacks amid Google AI breach",
+    "What made California storms bad enough to postpone the Rose Parade",
+    "Vail Resorts data breach exposed personal info of 8.9 million guests",
+    "Snapchat, Çocuklar İçin 90 Dakika Sınırı Getiriyor: Nasıl Çalışacak?",
+    "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+    "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation"
   ],
   "concepts": [
     "Side-channel attack",
@@ -232,6 +240,7 @@
     "Server-Side Request Forgery",
     "SQL injection",
     "Pass-the-hash",
-    "Lateral movement"
+    "Lateral movement",
+    "Cross-Site Request Forgery"
   ]
 }

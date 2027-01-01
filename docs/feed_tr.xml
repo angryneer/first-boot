@@ -14,6 +14,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2027-01-01 | Günün Özeti</title>
+      <description>Günaydın, First Boot'a hoş geldiniz. Bugün 1 Ocak 2027, Cuma. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce yapay zekâ destekli saldırıların yol açtığı olağanüstü hal ilanından başlayıp, Anthropic'in karşılaştığı başarısız saldırılara ve Google'ın Gemini modellerine ait kodun çalındığı ihlale bakacağız. Ardından Kaliforniya'daki fırtınaların Rose Parade'i nasıl...</description>
+      <guid isPermaLink="false">tr-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 10:26:33 +0000</pubDate>
+      <enclosure url="https://github.com/angryneer/first-boot/releases/download/ep-2027-01-01/2027-01-01_tr.mp3" length="2438784" type="audio/mpeg"/>
+      <itunes:duration>06:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-31 | Günün Özeti</title>
       <description>Günaydın, First Boot'a hoş geldiniz. Bugün 31 Aralık 2026, Perşembe. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde yapay zekâ şirketlerini hedef alan siber saldırılar, Linux sistemlerinde yıllardır var olan bir güvenlik açığı, kumar benzeri tahmin piyasalarına getirilen yeni yasak, çocuk güvenliği konusunda Snapchat'in üstlendiği yükümlülükler ve kriptografi alanında...</description>
       <guid isPermaLink="false">tr-2026-12-31</guid>
