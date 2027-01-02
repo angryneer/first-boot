@@ -212,7 +212,15 @@
     "Snapchat, Çocuklar İçin 90 Dakika Sınırı Getiriyor: Nasıl Çalışacak?",
     "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
     "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-    "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation"
+    "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+    "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+    "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+    "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+    "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+    "Plaud says a hacker may have accessed your private recordings and conversations",
+    "Google raises Pixel 11 prices by up to $350",
+    "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain"
   ],
   "concepts": [
     "Side-channel attack",
@@ -241,6 +249,7 @@
     "SQL injection",
     "Pass-the-hash",
     "Lateral movement",
-    "Cross-Site Request Forgery"
+    "Cross-Site Request Forgery",
+    "Eavesdropping"
   ]
 }

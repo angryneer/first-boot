@@ -1,6 +1,15 @@
 {
   "tr": [
     {
+      "title": "2027-01-02 | Günün Özeti",
+      "guid": "tr-2027-01-02",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2027-01-02/2027-01-02_tr.mp3",
+      "pubDate": "Sat, 02 Jan 2027 09:45:33 +0000",
+      "size": 3010752,
+      "duration": "08:21",
+      "description": "Günaydın, First Boot'a hoş geldiniz. Bugün 2 Ocak 2027, Cumartesi. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce iOS 27 kullanıcılarını hedefleyen yeni bir exploit kit'i, ardından bir güvenlik şirketinin kendi altyapısında yaşadığı olaylı bir durumu ve yapay zeka şirketi Anthropic'in kullanıcı verilerini üçüncü bir tarafa yanlışlıkla gönderdiğini konuşacağız...."
+    },
+    {
       "title": "2027-01-01 | Günün Özeti",
       "guid": "tr-2027-01-01",
       "url": "https://github.com/angryneer/first-boot/releases/download/ep-2027-01-01/2027-01-01_tr.mp3",
@@ -245,6 +254,15 @@
     }
   ],
   "en": [
+    {
+      "title": "2027-01-02 | Daily Briefing",
+      "guid": "en-2027-01-02",
+      "url": "https://github.com/angryneer/first-boot/releases/download/ep-2027-01-02/2027-01-02_en.mp3",
+      "pubDate": "Sat, 02 Jan 2027 09:45:33 +0000",
+      "size": 2664288,
+      "duration": "07:24",
+      "description": "Good morning, and welcome to First Boot. It's Saturday, 2 January 2027. Here's your tech and cybersecurity briefing for today.  Today we're looking at a new iPhone exploit kit that reaches people through hacked websites, an AI security company whose own AI agents pushed malicious code into its scanning tools, and an AI company that admitted sending user data to a third party for years. We'll also..."
+    },
     {
       "title": "2027-01-01 | Daily Briefing",
       "guid": "en-2027-01-01",

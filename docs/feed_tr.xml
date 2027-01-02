@@ -14,6 +14,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2027-01-02 | Günün Özeti</title>
+      <description>Günaydın, First Boot'a hoş geldiniz. Bugün 2 Ocak 2027, Cumartesi. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce iOS 27 kullanıcılarını hedefleyen yeni bir exploit kit'i, ardından bir güvenlik şirketinin kendi altyapısında yaşadığı olaylı bir durumu ve yapay zeka şirketi Anthropic'in kullanıcı verilerini üçüncü bir tarafa yanlışlıkla gönderdiğini konuşacağız....</description>
+      <guid isPermaLink="false">tr-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 09:45:33 +0000</pubDate>
+      <enclosure url="https://github.com/angryneer/first-boot/releases/download/ep-2027-01-02/2027-01-02_tr.mp3" length="3010752" type="audio/mpeg"/>
+      <itunes:duration>08:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2027-01-01 | Günün Özeti</title>
       <description>Günaydın, First Boot'a hoş geldiniz. Bugün 1 Ocak 2027, Cuma. İşte teknoloji ve siber güvenlik dünyasında bugünün özeti.  Bugünkü bölümde önce yapay zekâ destekli saldırıların yol açtığı olağanüstü hal ilanından başlayıp, Anthropic'in karşılaştığı başarısız saldırılara ve Google'ın Gemini modellerine ait kodun çalındığı ihlale bakacağız. Ardından Kaliforniya'daki fırtınaların Rose Parade'i nasıl...</description>
       <guid isPermaLink="false">tr-2027-01-01</guid>

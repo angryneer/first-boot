@@ -14,6 +14,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2027-01-02 | Daily Briefing</title>
+      <description>Good morning, and welcome to First Boot. It's Saturday, 2 January 2027. Here's your tech and cybersecurity briefing for today.  Today we're looking at a new iPhone exploit kit that reaches people through hacked websites, an AI security company whose own AI agents pushed malicious code into its scanning tools, and an AI company that admitted sending user data to a third party for years. We'll also...</description>
+      <guid isPermaLink="false">en-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 09:45:33 +0000</pubDate>
+      <enclosure url="https://github.com/angryneer/first-boot/releases/download/ep-2027-01-02/2027-01-02_en.mp3" length="2664288" type="audio/mpeg"/>
+      <itunes:duration>07:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2027-01-01 | Daily Briefing</title>
       <description>Good morning, and welcome to First Boot. It's Friday, 1 January 2027. Here's your tech and cybersecurity briefing for today.  Today we start with Virginia's decision to declare a state of emergency over escalating cyberattacks, then look at a failed attack on Anthropic that came around the same time as a breach at Google. After that we cover the California storms that forced officials to postpone...</description>
       <guid isPermaLink="false">en-2027-01-01</guid>
